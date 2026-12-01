@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "VKTHhSwT_qk",
+    "name": "Mummy-D - Bars of My Life",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Mummy-Dがキュレーターを務めた「Red Bull 64 Bars」から生まれた曲。64小節の進行に自身の年齢を重ね、半生をたどっていく。",
+      "en": "The track grew out of Red Bull 64 Bars, a project Mummy-D curated. He uses the progression of those 64 bars to trace his life through different ages."
+    },
+    "thumbnail": "https://img.youtube.com/vi/VKTHhSwT_qk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:38.691Z"
+  },
+  {
+    "youtube_id": "gddQhQnwZIY",
+    "name": "Xzibit - What U See Is What U Get",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Xzibit本人がワンショットで撮る構想を出した。街を歩くXzibitにカメラがついていき、周囲で次々に起きる出来事まで一続きで映す。",
+      "en": "Xzibit came up with the single-take concept. The camera follows him through the neighborhood as a succession of incidents plays out around him in the same shot."
+    },
+    "thumbnail": "https://img.youtube.com/vi/gddQhQnwZIY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:37.691Z"
+  },
+  {
+    "youtube_id": "zMGai5DCd-g",
+    "name": "Kaneee, Kohjiya & Yvng Patra - Champions",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/zMGai5DCd-g/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:36.691Z"
+  },
+  {
+    "youtube_id": "8kyWDhB_QeI",
+    "name": "Kanye West - All Falls Down feat. Syleena Johnson",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "初期版で使っていたLauryn Hill「Mystery of Iniquity」の録音に代わり、リリース版ではSyleena Johnsonがそのフックを歌い直した。",
+      "en": "An early version used Lauryn Hill’s recording of “Mystery of Iniquity.” Syleena Johnson sang the hook anew for the released version."
+    },
+    "thumbnail": "https://img.youtube.com/vi/8kyWDhB_QeI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:35.691Z"
+  },
+  {
+    "youtube_id": "ung-YlfB0qs",
+    "name": "m-flo - How You Like Me Now?",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/ung-YlfB0qs/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:34.691Z"
+  },
+  {
+    "youtube_id": "2LiwVjCP8tk",
+    "name": "Stalley - Lincoln Way Nights (Shop Remix) feat. Rick Ross",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/2LiwVjCP8tk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:33.691Z"
+  },
+  {
+    "youtube_id": "JazfYnh2HoU",
+    "name": "Tobe Nwigwe - Caged Birds feat. NELL",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/JazfYnh2HoU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:32.691Z"
+  },
+  {
+    "youtube_id": "SpykaL6PhoU",
+    "name": "OZworld - 畳 -Tatami-",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/SpykaL6PhoU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:31.691Z"
+  },
+  {
+    "youtube_id": "NJea386275c",
+    "name": "Tyler, The Creator - WUSYANAME feat. YoungBoy Never Broke Again & Ty Dolla $ign",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/NJea386275c/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:30.691Z"
+  },
+  {
+    "youtube_id": "Kr0tTbTbmVA",
+    "name": "DJ Jazzy Jeff & The Fresh Prince - Summertime",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "DJ Jazzy Jeffは、Will Smithがフィラデルフィアを懐かしんだことが作詞のきっかけだったと振り返る。ビートにはKool & the Gangの「Summer Madness」が使われている。",
+      "en": "DJ Jazzy Jeff recalls Will Smith missing Philadelphia as a spark for the lyrics. The beat draws on Kool & the Gang’s “Summer Madness.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/Kr0tTbTbmVA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T10:00:29.691Z"
+  },
+  {
     "youtube_id": "3vdCKkNVsbI",
     "name": "JUBEE - Joyride feat. SARA-J",
     "region": "jp",
