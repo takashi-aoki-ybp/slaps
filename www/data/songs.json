@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "3vdCKkNVsbI",
+    "name": "JUBEE - Joyride feat. SARA-J",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "JUBEEは元のビートを反復するループから作り、後から展開を加えた。自分のヴァースが形になった段階で、女性の歌声を加える構成が浮かんだという。",
+      "en": "JUBEE started with a repeating loop and added changes to the beat as it developed. He recalls imagining a female vocalist on the track once his own verse had taken shape."
+    },
+    "thumbnail": "https://img.youtube.com/vi/3vdCKkNVsbI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:48.391Z"
+  },
+  {
+    "youtube_id": "zfpR9jKy0IQ",
+    "name": "Da Brat - Funkdafied",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "The Isley Brothersの「Between the Sheets」をベースに、Da BratとJermaine Dupriが交互にフレーズを出し合い、二人とも気に入ったラインを残して作った。",
+      "en": "Working over the Isley Brothers’ “Between the Sheets” groove, Da Brat and Jermaine Dupri took turns proposing lines and kept the ones they both liked."
+    },
+    "thumbnail": "https://img.youtube.com/vi/zfpR9jKy0IQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:47.391Z"
+  },
+  {
+    "youtube_id": "wxB5lBauG9E",
+    "name": "SIRUP - Pool",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "SIRUPは『FEEL GOOD』をこの曲で始め、「LOOP」で締めくくった。対になる曲名は、先に音楽の流れを考えて決めた曲順から生まれた。",
+      "en": "SIRUP opens FEEL GOOD with this track and closes it with “LOOP.” He says the mirrored titles came out of an album sequence he had first put together for musical reasons."
+    },
+    "thumbnail": "https://img.youtube.com/vi/wxB5lBauG9E/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:46.391Z"
+  },
+  {
+    "youtube_id": "TdJjqApa3e0",
+    "name": "Clipse - Mr. Me Too feat. Pharrell Williams",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/TdJjqApa3e0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:45.391Z"
+  },
+  {
+    "youtube_id": "H0LHHj_nQVk",
+    "name": "AKLO - カマす or Die feat. ZORN",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/H0LHHj_nQVk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:44.391Z"
+  },
+  {
+    "youtube_id": "LlPX1VIgRZE",
+    "name": "Lil' Kim - No Time feat. Puff Daddy",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/LlPX1VIgRZE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:43.391Z"
+  },
+  {
+    "youtube_id": "RXjaRQfOvt4",
+    "name": "NENE - 慈愛",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/RXjaRQfOvt4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:42.391Z"
+  },
+  {
+    "youtube_id": "rc-Vqcud32I",
+    "name": "ScHoolboy Q - Break the Bank",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/rc-Vqcud32I/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:41.391Z"
+  },
+  {
+    "youtube_id": "79ZP946eNVQ",
+    "name": "Kano - 3 Wheel-ups feat. Giggs",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/79ZP946eNVQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:40.391Z"
+  },
+  {
+    "youtube_id": "TDpsE5f9fh4",
+    "name": "Larry June & The Alchemist - 89 Earthquake",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/TDpsE5f9fh4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T04:05:39.391Z"
+  },
+  {
     "youtube_id": "frPa5_fkkzI",
     "name": "LANA - TURN IT UP feat. Candee & ZOT on the WAVE",
     "region": "jp",
