@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "frPa5_fkkzI",
+    "name": "LANA - TURN IT UP feat. Candee & ZOT on the WAVE",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "LANAは17歳頃、歌詞に行き詰まったときに母親からアイデアをもらい、Candeeにも助けられたと振り返る。この曲を機に街で声をかけられることが増えたという。",
+      "en": "LANA recalls getting ideas from her mother and help from Candee when she got stuck writing the lyrics at around 17. She says people began recognizing her on the street more often after the song came out."
+    },
+    "thumbnail": "https://img.youtube.com/vi/frPa5_fkkzI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:40.366Z"
+  },
+  {
+    "youtube_id": "-OqrcUvrbRY",
+    "name": "Anderson .Paak - Come Down",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/-OqrcUvrbRY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:39.366Z"
+  },
+  {
+    "youtube_id": "wq6A3sihFkg",
+    "name": "chelmico - Highlight",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "犬派か猫派かを問いかける歌詞に加え、犬の鳴きまねも録音に入っている。",
+      "en": "Alongside a line asking whether you prefer dogs or cats, the recording includes an imitation of a dog barking."
+    },
+    "thumbnail": "https://img.youtube.com/vi/wq6A3sihFkg/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:38.366Z"
+  },
+  {
+    "youtube_id": "opkRF3UZSJw",
+    "name": "Missy Elliott - She's a Bitch",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Missy Elliottは、女性に向けられる侮蔑語を自分の側から捉え直すこの曲を、当初はアルバム全体のタイトルにもするつもりだった。",
+      "en": "Missy Elliott originally wanted to give the whole album the title of this track, which reclaims an insult often directed at women."
+    },
+    "thumbnail": "https://img.youtube.com/vi/opkRF3UZSJw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:37.366Z"
+  },
+  {
+    "youtube_id": "4rIgr0mvCaU",
+    "name": "韻シスト - 風にのせて",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "バンドは、種をまいてから実りを迎えるまでの過程を日常に重ね、次の収穫を待つ気持ちを歌にしたと紹介している。",
+      "en": "The band describes the song as drawing a parallel between everyday life and the time it takes for what you plant to bear fruit, with an eye toward the next harvest."
+    },
+    "thumbnail": "https://img.youtube.com/vi/4rIgr0mvCaU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:36.366Z"
+  },
+  {
+    "youtube_id": "giBVHAObO0g",
+    "name": "Rico Nasty - OHFR?",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Rico Nastyによれば、制作時にビートのテンポ設定がうまくいかず、ラップを乗せられるか周囲も疑っていたが、いざ始めると曲は短時間で仕上がった。",
+      "en": "Rico Nasty recalls a tempo setup problem that left people in the session unsure she could rap over the beat. Once she started, the track came together quickly."
+    },
+    "thumbnail": "https://img.youtube.com/vi/giBVHAObO0g/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:35.366Z"
+  },
+  {
+    "youtube_id": "iH8PB1uBLrU",
+    "name": "Skaai - Nectar.",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/iH8PB1uBLrU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:34.366Z"
+  },
+  {
+    "youtube_id": "t21DFnu00Dc",
+    "name": "Ludacris - Rollout (My Business)",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/t21DFnu00Dc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:33.366Z"
+  },
+  {
+    "youtube_id": "QCCxLpT9ymc",
+    "name": "Tierra Whack - Dora",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/QCCxLpT9ymc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:32.366Z"
+  },
+  {
+    "youtube_id": "tAhp17Mp7Xs",
+    "name": "Kris Kross - Warm It Up",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "当初のEP企画がアルバムに広がった際に、「Jump」とともに書き足された曲。制作に参加したJoe Nicoloが当時の経緯を語っている。",
+      "en": "Joe Nicolo recalls that this track and “Jump” were added when the original plan for an EP expanded into a full album."
+    },
+    "thumbnail": "https://img.youtube.com/vi/tAhp17Mp7Xs/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-01T00:06:31.366Z"
+  },
+  {
     "youtube_id": "fwDr-1hc8Cc",
     "name": "Apollo Brown & Ras Kass - Deliver Us From Evil",
     "region": "us",
