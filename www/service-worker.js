@@ -1,4 +1,4 @@
-const CACHE_NAME = 'slaps-v5.08';
+const CACHE_NAME = 'slaps-v5.09';
 const ASSETS = [
   './',
   './index.html',

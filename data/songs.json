@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "LOtkH5amC7s",
+    "name": "Pharrell Williams - Frontin' feat. Jay-Z",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Pharrellは当初、Princeに歌ってもらうつもりでこの曲の別バージョンを書いたと振り返っている。",
+      "en": "Pharrell recalled writing an early version of the song with Prince in mind as the singer."
+    },
+    "thumbnail": "https://img.youtube.com/vi/LOtkH5amC7s/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:26.044Z"
+  },
+  {
+    "youtube_id": "Wg1r9qa9JN0",
+    "name": "m-flo - been so long",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Wg1r9qa9JN0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:25.044Z"
+  },
+  {
+    "youtube_id": "VrDfSZ_6f4U",
+    "name": "Kid Cudi - Day 'n' Nite",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Kid Cudiが先にサビを歌って聴かせ、Dot Da Geniusがそのメロディーに合わせてビートを組んだ。二人は翌日に録音した。",
+      "en": "Kid Cudi sang the hook to Dot Da Genius, who built the beat around the melody. They recorded it the next day."
+    },
+    "thumbnail": "https://img.youtube.com/vi/VrDfSZ_6f4U/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:24.044Z"
+  },
+  {
+    "youtube_id": "SLrPo40X-Ag",
+    "name": "キングギドラ - 平成維新 feat. 童子-T & UZI",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/SLrPo40X-Ag/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:23.044Z"
+  },
+  {
+    "youtube_id": "GeoBFbcA-aM",
+    "name": "8Ball & MJG - You Don't Want Drama",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/GeoBFbcA-aM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:22.044Z"
+  },
+  {
+    "youtube_id": "IFyLlUBHntA",
+    "name": "スチャダラパー - ビート道 feat. ロボ宙",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/IFyLlUBHntA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:21.044Z"
+  },
+  {
+    "youtube_id": "478qwzcJtlM",
+    "name": "Aesop Rock - Cycles to Gehenna",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/478qwzcJtlM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:20.044Z"
+  },
+  {
+    "youtube_id": "q5-4wstjh1s",
+    "name": "PUSHIM × 韻シスト - Dreamin'",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/q5-4wstjh1s/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:19.044Z"
+  },
+  {
+    "youtube_id": "PH34kMOjmQk",
+    "name": "The Game - How We Do feat. 50 Cent",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/PH34kMOjmQk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:18.044Z"
+  },
+  {
+    "youtube_id": "1TW1VbInoxM",
+    "name": "Smino - Netflix & Dusse",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/1TW1VbInoxM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-02T00:12:17.044Z"
+  },
+  {
     "youtube_id": "VKTHhSwT_qk",
     "name": "Mummy-D - Bars of My Life",
     "region": "jp",
