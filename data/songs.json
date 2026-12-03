@@ -32349,5 +32349,145 @@
     "thumbnail": "https://img.youtube.com/vi/wyD8IUKZaNg/mqdefault.jpg",
     "conscious_turnt": 3,
     "created_at": "2026-11-30T10:04:30Z"
+  },
+  {
+    "youtube_id": "eJunijzmjks",
+    "name": "The Pharcyde - Otha Fish",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Slimkid3が、失恋から気持ちを立て直していく過程を、ラップと歌を行き来しながら描く。",
+      "en": "Slimkid3 moves between rap and singing as he describes finding his footing after heartbreak."
+    },
+    "thumbnail": "https://img.youtube.com/vi/eJunijzmjks/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:35.597Z"
+  },
+  {
+    "youtube_id": "-VqAt9eOKi8",
+    "name": "Jeru The Damaja - You Can't Stop The Prophet",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/-VqAt9eOKi8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:36.597Z"
+  },
+  {
+    "youtube_id": "7zDfs9vNX-8",
+    "name": "Black Moon - Stay Real",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/7zDfs9vNX-8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:37.597Z"
+  },
+  {
+    "youtube_id": "v98beZWzgvI",
+    "name": "Kool G Rap - It's a Shame",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/v98beZWzgvI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:38.597Z"
+  },
+  {
+    "youtube_id": "rImkhbd1RXY",
+    "name": "Smif-N-Wessun - Stahfallah",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/rImkhbd1RXY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:39.597Z"
+  },
+  {
+    "youtube_id": "oL4fG3TIMdc",
+    "name": "Lyrics Born & The Poets of Rhythm - I Changed My Mind",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/oL4fG3TIMdc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:40.597Z"
+  },
+  {
+    "youtube_id": "brcjAjTr_fg",
+    "name": "STUTS & ZOT on the WAVE - 雨 feat. iri & Benjazzy",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/brcjAjTr_fg/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:41.597Z"
+  },
+  {
+    "youtube_id": "ieEGJIeNr-A",
+    "name": "TWINKLE+ - There is feat. NIPPS, MARIA, GAPPER",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/ieEGJIeNr-A/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:42.597Z"
+  },
+  {
+    "youtube_id": "8h4Z6p7H-U4",
+    "name": "GAGLE - ソレイライ feat. MONKEY MAJIK",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/8h4Z6p7H-U4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:43.597Z"
+  },
+  {
+    "youtube_id": "_LDuTnyG5lo",
+    "name": "LIBRO - とめない歩み",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/_LDuTnyG5lo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T10:08:44.597Z"
   }
 ]
