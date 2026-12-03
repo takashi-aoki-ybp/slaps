@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "jEJa7t4ST0I",
+    "name": "Warren G - This D.J. feat. O.G.L.B.",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ヴァースに出てくるCISは、Warren GがSnoop Doggの兄とバスケットボールをしたロングビーチの学校を指す。",
+      "en": "The CIS named in the verse is the Long Beach school where Warren G played basketball with Snoop Dogg’s older brother."
+    },
+    "thumbnail": "https://img.youtube.com/vi/jEJa7t4ST0I/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:21.653Z"
+  },
+  {
+    "youtube_id": "EALT8ss65eE",
+    "name": "Kohjiya - Josetsusha! feat. YungFLX",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "東京に雪が降った2024年2月5日に制作。Kohjiyaは自分を除雪車に見立て、部屋の中から雪を溶かすほど熱い曲を作ろうとした。",
+      "en": "The track was made on February 5, 2024, when it snowed in Tokyo. Kohjiya imagined himself as a snowplow and set out to make a track hot enough to melt the snow from indoors."
+    },
+    "thumbnail": "https://img.youtube.com/vi/EALT8ss65eE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:20.653Z"
+  },
+  {
+    "youtube_id": "vFofKGKlWo4",
+    "name": "Outkast - Player's Ball (Radio Remix)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "もとはレーベルのクリスマス企画のために作った曲。Big BoiとSleepy Brownは、定番の祝祭曲の代わりに仲間たちがその日をどう過ごすかを描いたと振り返る。",
+      "en": "The song began as a contribution to the label’s Christmas compilation. Big Boi and Sleepy Brown recall using it to tell how their circle spent the holiday."
+    },
+    "thumbnail": "https://img.youtube.com/vi/vFofKGKlWo4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:19.653Z"
+  },
+  {
+    "youtube_id": "gZy3groE9Rs",
+    "name": "NORIKIYO - やるなら今",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/gZy3groE9Rs/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:18.653Z"
+  },
+  {
+    "youtube_id": "t490zXLrQDE",
+    "name": "Snow Tha Product & Bizarrap - Bzrp Music Sessions, Vol. 39/66",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "英語とスペイン語を行き来するこのセッションを、Snow Tha Productはラテンアメリカのリスナーへの自己紹介だったと振り返っている。",
+      "en": "Snow Tha Product switches between English and Spanish in a session she described as her introduction to listeners in Latin America."
+    },
+    "thumbnail": "https://img.youtube.com/vi/t490zXLrQDE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:17.653Z"
+  },
+  {
+    "youtube_id": "K5ZeVdlKc9g",
+    "name": "GADORO - カタツムリ",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "幼い頃、両親に代わって面倒を見てくれた亡き祖母に向けた曲。GADOROは詩をそのまま語るようなフロウを使った曲の一つに挙げている。",
+      "en": "The song addresses GADORO’s late grandmother, who looked after him as a child. He cites it as an example of his spoken-poetry-like delivery."
+    },
+    "thumbnail": "https://img.youtube.com/vi/K5ZeVdlKc9g/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:16.653Z"
+  },
+  {
+    "youtube_id": "gczBgNB-p1w",
+    "name": "Jeezy - Soul Survivor feat. Akon",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/gczBgNB-p1w/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:15.653Z"
+  },
+  {
+    "youtube_id": "h4-LcyqrCvE",
+    "name": "Red Eye × OVER KILL - POCKET 2.0 feat. ANARCHY",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/h4-LcyqrCvE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:14.653Z"
+  },
+  {
+    "youtube_id": "4t1zDhu6_FU",
+    "name": "Tobe Nwigwe - BEEN BROKE feat. Fat Nwigwe, 2 Chainz & Chamillionaire",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4t1zDhu6_FU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:13.653Z"
+  },
+  {
+    "youtube_id": "kEmWsCJzIs4",
+    "name": "Shygirl - Firefly (Midnight Edition)",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/kEmWsCJzIs4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-03T03:59:12.653Z"
+  },
+  {
     "youtube_id": "zp5EOREHcuY",
     "name": "Kool G Rap - Fast Life feat. Nas",
     "region": "us",
