@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "B8kW6IEBdf0",
+    "name": "Gang Starr - Ex Girl to Next Girl",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/B8kW6IEBdf0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:09.580Z"
+  },
+  {
+    "youtube_id": "UuTxl_osW4M",
+    "name": "KID FRESINO - Girl got a cute face feat. Campanella",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/UuTxl_osW4M/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:08.580Z"
+  },
+  {
+    "youtube_id": "pKrVAznccZ0",
+    "name": "Da Brat - What'chu Like feat. Tyrese",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/pKrVAznccZ0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:07.580Z"
+  },
+  {
+    "youtube_id": "0eQL3BrRqM8",
+    "name": "Dessa - Dixon's Girl",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Dessaによると、旅先で出会った女性ラッパーが曲の物語のきっかけになった。ヒップホップの現場で同じ立場の女性と出会える機会は当時少なく、その出会いは特別だったと振り返っている。",
+      "en": "Dessa says the story grew out of meeting another woman rapper while traveling. She recalls how rare it was to meet fellow women performers in hip-hop at the time, which made the encounter stand out."
+    },
+    "thumbnail": "https://img.youtube.com/vi/0eQL3BrRqM8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:06.580Z"
+  },
+  {
+    "youtube_id": "mrzbFkflO2c",
+    "name": "ISSUGI & GRADIS NICE - DigDag",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/mrzbFkflO2c/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:05.580Z"
+  },
+  {
+    "youtube_id": "91QQqfr1qzE",
+    "name": "Rico Nasty - Rage",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Rico Nastyはこの曲をスクリーモと呼び、公開前は聴き手から何を期待されるようになるか不安だったと話している。同時に、自分の表現に自信を持つきっかけになった曲でもあるという。",
+      "en": "Rico Nasty described the track as screamo and said she worried before releasing it about what listeners would expect from her afterward. She also credits the song with helping her feel more comfortable in her own style."
+    },
+    "thumbnail": "https://img.youtube.com/vi/91QQqfr1qzE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:04.580Z"
+  },
+  {
+    "youtube_id": "XrPlU6cKgYE",
+    "name": "サイプレス上野とロベルト吉野 - メリゴ feat. SKY-HI",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "サイプレス上野は、回り続ける地球をメリーゴーランドに重ねた。同じ場所を回りながらも、乗って楽しむ子どもの姿に「一歩踏み出す」感覚を重ねて詞を書いたという。",
+      "en": "Cypress Ueno likened the turning Earth to a merry-go-round. He says the lyrics grew from the idea that the children riding it are taking a step forward simply by getting on and enjoying the ride."
+    },
+    "thumbnail": "https://img.youtube.com/vi/XrPlU6cKgYE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:03.580Z"
+  },
+  {
+    "youtube_id": "u9jQXwKTjdU",
+    "name": "Brother Ali - Greatest That Never Lived",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/u9jQXwKTjdU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:02.580Z"
+  },
+  {
+    "youtube_id": "AK4wiY1ynJ4",
+    "name": "WILYWNKA - Don't Forget feat. ISSUGI",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/AK4wiY1ynJ4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:01.580Z"
+  },
+  {
+    "youtube_id": "Gs35GZEvXPc",
+    "name": "Gang Starr - Discipline feat. Total",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Gs35GZEvXPc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-04T03:24:00.580Z"
+  },
+  {
     "youtube_id": "jEJa7t4ST0I",
     "name": "Warren G - This D.J. feat. O.G.L.B.",
     "region": "us",
