@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "r0-aMFMCuVw",
+    "name": "Kamaiyah - Out the Bottle",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/r0-aMFMCuVw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:07.547Z"
+  },
+  {
+    "youtube_id": "-vK-pDfz1SM",
+    "name": "COMA-CHI - perfect angel",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "COMA-CHIは、歌詞に出てくる「angel」は天使そのものを指すと語っている。",
+      "en": "COMA-CHI said the lyrics refer to a literal angel."
+    },
+    "thumbnail": "https://img.youtube.com/vi/-vK-pDfz1SM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:06.547Z"
+  },
+  {
+    "youtube_id": "hjPLkPsLxc4",
+    "name": "Greg Street - Good Day feat. Nappy Roots",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/hjPLkPsLxc4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:05.547Z"
+  },
+  {
+    "youtube_id": "KmCdSNMBlzA",
+    "name": "般若 - やってもねえのに",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/KmCdSNMBlzA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:04.547Z"
+  },
+  {
+    "youtube_id": "13cfz8dkWkI",
+    "name": "Rah Digga - Tight",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/13cfz8dkWkI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:03.547Z"
+  },
+  {
+    "youtube_id": "smleVe12kEo",
+    "name": "SHINGO★西成 - うしろきいつけや feat. Red Eye",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/smleVe12kEo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:02.547Z"
+  },
+  {
+    "youtube_id": "AJjBO08N2_k",
+    "name": "J Dilla - Won't Do",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "J Dillaの死後に発表された曲で、映像には弟のIlla Jも登場する。",
+      "en": "The track was released after J Dilla’s death. His younger brother Illa J appears in the video."
+    },
+    "thumbnail": "https://img.youtube.com/vi/AJjBO08N2_k/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:01.547Z"
+  },
+  {
+    "youtube_id": "jIjDxgXcKMI",
+    "name": "KREVA - スタート",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "別れを告げる相手に、これから別々の道を進む二人の新しい出発を歌っている。",
+      "en": "KREVA addresses the person he is parting from and imagines a new beginning for both of them as they go their separate ways."
+    },
+    "thumbnail": "https://img.youtube.com/vi/jIjDxgXcKMI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:14:00.547Z"
+  },
+  {
+    "youtube_id": "XEpTSc2P0qA",
+    "name": "Masta Ace - Me & AG feat. A.G.",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/XEpTSc2P0qA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:13:59.547Z"
+  },
+  {
+    "youtube_id": "Yfy2UQnWQOw",
+    "name": "Little Simz - Poison Ivy feat. Tilla",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Yfy2UQnWQOw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-06T00:13:58.547Z"
+  },
+  {
     "youtube_id": "acUoJ-GP37g",
     "name": "Pharoahe Monch - Broken Again",
     "region": "us",
