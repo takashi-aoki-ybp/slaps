@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "pZG7IK99OvI",
+    "name": "Ludacris - Stand Up feat. Shawnna",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "2003年12月6日付のBillboard Hot 100で、Ludacrisにとって初の1位を獲得した。",
+      "en": "On the Billboard Hot 100 dated December 6, 2003, it became Ludacris’s first No. 1."
+    },
+    "thumbnail": "https://img.youtube.com/vi/pZG7IK99OvI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:31.141Z"
+  },
+  {
+    "youtube_id": "RNBiaZbFGII",
+    "name": "m-flo - come again",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "☆Taku Takahashiは、制作時にUKガラージの2ステップを目指したものの、自分たちの解釈で別の形になったと振り返っている。",
+      "en": "☆Taku Takahashi has said that they aimed for UK garage’s two-step sound, and their own interpretation took the track in a different direction."
+    },
+    "thumbnail": "https://img.youtube.com/vi/RNBiaZbFGII/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:30.141Z"
+  },
+  {
+    "youtube_id": "1naqZ1en8pg",
+    "name": "KRS-One - Black Black Black",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/1naqZ1en8pg/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:29.141Z"
+  },
+  {
+    "youtube_id": "Y8DROicWN3o",
+    "name": "Jambo Lacquer - ひととき",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Y8DROicWN3o/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:28.141Z"
+  },
+  {
+    "youtube_id": "ZUA4r0tr0iA",
+    "name": "TiaCorine & Kenny Beats - Luigi",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "TiaCorineは、Kenny Beatsと作ったこの曲が約2時間でできたと語っている。",
+      "en": "TiaCorine says she made the track with Kenny Beats in about two hours."
+    },
+    "thumbnail": "https://img.youtube.com/vi/ZUA4r0tr0iA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:27.141Z"
+  },
+  {
+    "youtube_id": "cVdmtftk8sQ",
+    "name": "RIP SLYME - Hot chocolate",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "シングルのパッケージでは、グループが明治製菓とコラボレーションした。",
+      "en": "The group collaborated with Meiji Seika on the single’s packaging."
+    },
+    "thumbnail": "https://img.youtube.com/vi/cVdmtftk8sQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:26.141Z"
+  },
+  {
+    "youtube_id": "nobyMYOD5Bg",
+    "name": "Little Simz - Boss",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/nobyMYOD5Bg/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:25.141Z"
+  },
+  {
+    "youtube_id": "AiwvPmRTv6M",
+    "name": "Big Pun - Twinz (Deep Cover ’98) feat. Fat Joe",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Dr. Dreの「Deep Cover」のビートを作り直し、Big PunとFat Joeが交互にラップを重ねた。",
+      "en": "Big Pun and Fat Joe trade verses over a remake of Dr. Dre’s “Deep Cover” beat."
+    },
+    "thumbnail": "https://img.youtube.com/vi/AiwvPmRTv6M/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:24.141Z"
+  },
+  {
+    "youtube_id": "z9O-sUjUAfk",
+    "name": "U-zhaan × 環ROY × 鎮座DOPENESS - にゃー feat. 矢野顕子",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/z9O-sUjUAfk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:23.141Z"
+  },
+  {
+    "youtube_id": "ySPYtDX-uGI",
+    "name": "Slum Village - Ez Up",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "2005年、曲の歌詞を変えたバージョンがシボレーのCMに使われた。",
+      "en": "In 2005, Chevrolet used a version with revised lyrics in a commercial."
+    },
+    "thumbnail": "https://img.youtube.com/vi/ySPYtDX-uGI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T00:08:22.141Z"
+  },
+  {
     "youtube_id": "kZlhbx3yGkQ",
     "name": "Method Man - Release Yo' Delf",
     "region": "us",
