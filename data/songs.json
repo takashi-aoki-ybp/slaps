@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "-Toes9qMfmw",
+    "name": "EPMD - Head Banger (feat. K-Solo & Redman)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/-Toes9qMfmw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:48.666Z"
+  },
+  {
+    "youtube_id": "p6IEWjz1eTQ",
+    "name": "HALCALI - LOOK",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "アニメ『出ましたっ！パワパフガールズZ』の第2期エンディングテーマ。",
+      "en": "The second ending theme for the anime Powerpuff Girls Z."
+    },
+    "thumbnail": "https://img.youtube.com/vi/p6IEWjz1eTQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:47.666Z"
+  },
+  {
+    "youtube_id": "_xxu2Kkxhcw",
+    "name": "UGK - Use Me Up",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/_xxu2Kkxhcw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:46.666Z"
+  },
+  {
+    "youtube_id": "gybxx9Ir8Jw",
+    "name": "BIM - サンビーム",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/gybxx9Ir8Jw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:45.666Z"
+  },
+  {
+    "youtube_id": "MLXMFZpS0qc",
+    "name": "Busta Rhymes - Get Out!!",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/MLXMFZpS0qc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:44.666Z"
+  },
+  {
+    "youtube_id": "0HDUPfYS-P4",
+    "name": "7 & MIKADO - Flyday",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "配信に先立ち、渋谷WWWでのツーマンライブ『〈XX〉』と、ヒップホップフェス『POP YOURS』で披露された。",
+      "en": "The duo performed the track at their joint show at Shibuya WWW and at the POP YOURS festival before its digital release."
+    },
+    "thumbnail": "https://img.youtube.com/vi/0HDUPfYS-P4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:43.666Z"
+  },
+  {
+    "youtube_id": "l4wB7yne0gA",
+    "name": "Foxy Brown - Hot Spot",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/l4wB7yne0gA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:42.666Z"
+  },
+  {
+    "youtube_id": "d_5DUdzlS0I",
+    "name": "U-zhaan × 環ROY × 鎮座DOPENESS - おでん",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "タブラの演奏に合わせ、環ROYと鎮座DOPENESSが、ちくわや大根などのおでんの具を次々に紹介する。",
+      "en": "Over a tabla rhythm, Tamaki ROY and Chinza DOPENESS introduce oden ingredients one by one, including chikuwa fish cake and daikon."
+    },
+    "thumbnail": "https://img.youtube.com/vi/d_5DUdzlS0I/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:41.666Z"
+  },
+  {
+    "youtube_id": "MtSzpKiARrI",
+    "name": "k-os - Crabbuckit",
+    "region": "other",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "2005年のカナダのジュノー賞で年間最優秀シングルを受賞した。",
+      "en": "It won Single of the Year at Canada's 2005 Juno Awards."
+    },
+    "thumbnail": "https://img.youtube.com/vi/MtSzpKiARrI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:40.666Z"
+  },
+  {
+    "youtube_id": "IZvVWygOOwU",
+    "name": "Armand Hammer - Woke Up and Asked Siri How I'm Gonna Die",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/IZvVWygOOwU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-09T10:01:39.666Z"
+  },
+  {
     "youtube_id": "wJoU6Vbf-_o",
     "name": "Paul Wall - Sittin' Sidewayz feat. Big Pokey",
     "region": "us",
