@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "7FIWeuV6AAI",
+    "name": "Xzibit - Front 2 Back",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/7FIWeuV6AAI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:52.319Z"
+  },
+  {
+    "youtube_id": "3tiUA9ACcGY",
+    "name": "スチャダラパー - B-BOYブンガク",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/3tiUA9ACcGY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:51.319Z"
+  },
+  {
+    "youtube_id": "OvHkywYcRBo",
+    "name": "Queen Latifah - It's Alright (feat. Faith Evans)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/OvHkywYcRBo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:50.319Z"
+  },
+  {
+    "youtube_id": "15jf2sCogwA",
+    "name": "韻シスト - Don't leave me",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/15jf2sCogwA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:49.319Z"
+  },
+  {
+    "youtube_id": "mRo0aykmzHk",
+    "name": "Curren$y & Harry Fraud - Sixty-Seven Turbo Jet",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/mRo0aykmzHk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:48.319Z"
+  },
+  {
+    "youtube_id": "0ndbVoFFfkQ",
+    "name": "SOIL & “PIMP” SESSIONS × RHYMESTER - 初恋の悪魔 –Dance With The Devil–",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "SOIL & “PIMP” SESSIONSが手がけた劇伴テーマにRHYMESTERのラップを加えた曲。日本テレビ系ドラマ『初恋の悪魔』の最終章で使われた。",
+      "en": "RHYMESTER added rap to SOIL & “PIMP” SESSIONS’ instrumental theme for the final chapter of the Japanese TV drama Hatsukoi no Akuma."
+    },
+    "thumbnail": "https://img.youtube.com/vi/0ndbVoFFfkQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:47.319Z"
+  },
+  {
+    "youtube_id": "5bHoYQCREfE",
+    "name": "Talib Kweli - Waitin' for the DJ (feat. Bilal)",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/5bHoYQCREfE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:46.319Z"
+  },
+  {
+    "youtube_id": "wtmESajolnw",
+    "name": "Mummy-D - 虹色",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "子どもたちをどう励ませるかという発想から、外見で人を判断する風潮やLGBTQをめぐる偏見に触れ、自分と他人を肯定することを歌った。",
+      "en": "Mummy-D started by asking how to encourage younger listeners. He raps about accepting oneself and others while addressing appearance-based judgment and prejudice against LGBTQ people."
+    },
+    "thumbnail": "https://img.youtube.com/vi/wtmESajolnw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:45.319Z"
+  },
+  {
+    "youtube_id": "rqnbcA3A-ks",
+    "name": "Freddie Gibbs - Dark Hearted",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "日常化した暴力や薬物依存の場面をたどりながら、黒人であることで警察に撃たれかねないという恐れを語る。",
+      "en": "Gibbs recounts scenes of addiction and everyday violence alongside his fear of being shot by police because he is Black."
+    },
+    "thumbnail": "https://img.youtube.com/vi/rqnbcA3A-ks/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:44.319Z"
+  },
+  {
+    "youtube_id": "a1Q_E3jEVEQ",
+    "name": "Kardinal Offishall - BaKardi Slang",
+    "region": "other",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "トロントの言い回しを米国のラップでよく聞く表現と対比し、地元の呼び名「T-dot」をフックに置いた。本人は観客にその呼び名を叫んでほしかったと語っている。",
+      "en": "Kardinal contrasts Toronto expressions with phrases common in U.S. rap and puts the local nickname T-dot in the hook. He said he wanted crowds to shout it back."
+    },
+    "thumbnail": "https://img.youtube.com/vi/a1Q_E3jEVEQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-10T04:04:43.319Z"
+  },
+  {
     "youtube_id": "Z5ein59FLQ4",
     "name": "Missy Elliott - Hit ’Em Wit Da Hee (Remix) (feat. Lil’ Kim & Mocha)",
     "region": "us",
