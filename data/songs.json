@@ -1,5 +1,285 @@
 [
   {
+    "youtube_id": "NWV59vJY9z0",
+    "name": "SUGAR SOUL feat. Kenji - Garden",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/NWV59vJY9z0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:40.151Z"
+  },
+  {
+    "youtube_id": "q9M7XpHqeP0",
+    "name": "Wale - Chillin (feat. Lady Gaga)",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Steamの「Na Na Hey Hey Kiss Him Goodbye」のコーラスを取り込み、ラップと歌の合間に繰り返している。",
+      "en": "The track brings in the chorus from Steam’s “Na Na Hey Hey Kiss Him Goodbye” between the rapped and sung passages."
+    },
+    "thumbnail": "https://img.youtube.com/vi/q9M7XpHqeP0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:39.151Z"
+  },
+  {
+    "youtube_id": "eU4g1HLSfCc",
+    "name": "Lady Leshurr - Queen’s Speech 4 (Live at BBC Radio 1Xtra)",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "歯磨きを促すフックは、前作を朝に投稿したときに届いたコメントへの返答から生まれたと本人が語っている。",
+      "en": "Leshurr says the hook about brushing your teeth began as a comeback to a comment on the previous freestyle, which she had posted early in the morning."
+    },
+    "thumbnail": "https://img.youtube.com/vi/eU4g1HLSfCc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:38.151Z"
+  },
+  {
+    "youtube_id": "61kVUl6RhJI",
+    "name": "Crystal Kay - hard to say",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/61kVUl6RhJI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:37.151Z"
+  },
+  {
+    "youtube_id": "kVdDlb_6UIU",
+    "name": "Fat Joe - Flow Joe",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Fat Joeは、駆け出しの頃にKRS-Oneのステージで合いの手を入れ、セットの途中でこの曲を披露していたと振り返っている。",
+      "en": "Fat Joe recalls working as KRS-One’s hype man early in his career and performing this song in the middle of KRS-One’s set."
+    },
+    "thumbnail": "https://img.youtube.com/vi/kVdDlb_6UIU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:36.151Z"
+  },
+  {
+    "youtube_id": "ufPJo1eCW2c",
+    "name": "TENDRE - DOCUMENT",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "一人で録音した2018年版が、ライブでバンドと演奏するうちに変化。TENDREはそのアレンジを活動5周年のEP『BEGINNING』で録り直した。",
+      "en": "The original solo recording evolved as TENDRE played it live with his band. He recorded that arrangement for the fifth-anniversary EP BEGINNING."
+    },
+    "thumbnail": "https://img.youtube.com/vi/ufPJo1eCW2c/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:35.151Z"
+  },
+  {
+    "youtube_id": "8sdLn-btVeU",
+    "name": "Total - Kissin’ You",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/8sdLn-btVeU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:34.151Z"
+  },
+  {
+    "youtube_id": "9HtnTPs0BOs",
+    "name": "lecca - For You",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "自身のラジオ番組で、大切な人への思いをリスナーから募り、寄せられた体験談をもとに書いた曲。",
+      "en": "The song grew out of stories that listeners sent to lecca’s radio show about the people who mattered to them."
+    },
+    "thumbnail": "https://img.youtube.com/vi/9HtnTPs0BOs/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:33.151Z"
+  },
+  {
+    "youtube_id": "_rR8fKgRJ0M",
+    "name": "Wu-Tang Clan - Uzi (Pinky Ring)",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/_rR8fKgRJ0M/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:32.151Z"
+  },
+  {
+    "youtube_id": "W2mEjkBmDQo",
+    "name": "Donell Jones - U Know What's Up",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Donell Jonesによると、同じトラックには当初、車のクラクションを題材にした別の歌が載っていた。歌を差し替えて今の曲が生まれた。",
+      "en": "Donell Jones recalls that the backing track originally carried a different song about hearing a car horn. The vocals were rewritten into the version he recorded."
+    },
+    "thumbnail": "https://img.youtube.com/vi/W2mEjkBmDQo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:31.151Z"
+  },
+  {
+    "youtube_id": "R_yT9mpeY3w",
+    "name": "iri - rhythm",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/R_yT9mpeY3w/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:30.151Z"
+  },
+  {
+    "youtube_id": "3lO5eGEnyRA",
+    "name": "702 - Where My Girls At?",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/3lO5eGEnyRA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:29.151Z"
+  },
+  {
+    "youtube_id": "q-mAMH5S6VA",
+    "name": "Shad - Rose Garden",
+    "region": "other",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Joe South作の「Rose Garden」を歌ったThe Three Degreesの録音から、歌声をビートに取り込んでいる。",
+      "en": "The beat samples the Three Degrees’ recording of Joe South’s “Rose Garden,” weaving their vocals around Shad’s verses."
+    },
+    "thumbnail": "https://img.youtube.com/vi/q-mAMH5S6VA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:28.151Z"
+  },
+  {
+    "youtube_id": "I-GZS1i0MfA",
+    "name": "DOUBLE - Shake",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/I-GZS1i0MfA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:27.151Z"
+  },
+  {
+    "youtube_id": "sELR5SLXABI",
+    "name": "Amerie - Why Don't We Fall in Love",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "デビュー作『All I Have』の制作終盤に録音。Amerieは、最初にデモを聴いたときには曲をつかめなかったが、録音して手応えを感じたと語っている。",
+      "en": "Amerie recorded the song near the end of making All I Have. She recalls that the demo didn’t click at first, but the song came together once she recorded it."
+    },
+    "thumbnail": "https://img.youtube.com/vi/sELR5SLXABI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:26.151Z"
+  },
+  {
+    "youtube_id": "RCc_ly3vBfM",
+    "name": "WONK - Midnight Cruise",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/RCc_ly3vBfM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:25.151Z"
+  },
+  {
+    "youtube_id": "g8DGrc1uh7I",
+    "name": "The Beatnuts - No Escapin' This",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ビートにはEnoch Light and the Light Brigadeの「A Little Fugue for You and Me」が使われている。",
+      "en": "The beat samples “A Little Fugue for You and Me” by Enoch Light and the Light Brigade."
+    },
+    "thumbnail": "https://img.youtube.com/vi/g8DGrc1uh7I/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:24.151Z"
+  },
+  {
+    "youtube_id": "-Q3H95pd_Lw",
+    "name": "AI - Believe",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "フジテレビ系ドラマ『医龍-Team Medical Dragon-』の第1シリーズで主題歌に起用された。",
+      "en": "The song was the theme for the first season of the Japanese medical drama Iryu: Team Medical Dragon."
+    },
+    "thumbnail": "https://img.youtube.com/vi/-Q3H95pd_Lw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:23.151Z"
+  },
+  {
+    "youtube_id": "sXAPOukBxo4",
+    "name": "Jill Scott - Gettin’ in the Way",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "語り手が恋人の元交際相手に直接語りかける。穏やかな言い聞かせから、身を引くよう迫る言葉へと歌い方が変わる。",
+      "en": "Scott sings directly to her partner’s ex, shifting from measured persuasion to a demand that she back off."
+    },
+    "thumbnail": "https://img.youtube.com/vi/sXAPOukBxo4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:22.151Z"
+  },
+  {
+    "youtube_id": "IaeSM_njNmw",
+    "name": "Kari Faux - No Small Talk",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "サビのきっかけは友人Shaniceの一言。発表後にChildish Gambinoがリミックスし、ミックステープ『STN MTN』に収めた。",
+      "en": "A remark from Kari Faux’s friend Shanice inspired the chorus. Childish Gambino later remixed the track for his mixtape STN MTN."
+    },
+    "thumbnail": "https://img.youtube.com/vi/IaeSM_njNmw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-12T10:09:21.151Z"
+  },
+  {
     "youtube_id": "xl69e1Z2WUQ",
     "name": "ゆるふわギャング - Palm Tree",
     "region": "jp",
