@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "ylB0BIVS20U",
+    "name": "Faith Evans - Soon As I Get Home",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Evansは、遠征中のThe Notorious B.I.G.から聞きたかった言葉を、相手の視点に立って歌にしたと語っている。",
+      "en": "Evans said she wrote from the perspective of The Notorious B.I.G., imagining what she wished he would say to her while he was on the road."
+    },
+    "thumbnail": "https://img.youtube.com/vi/ylB0BIVS20U/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:06.670Z"
+  },
+  {
+    "youtube_id": "hLVLVf22Xuw",
+    "name": "YEN TOWN BAND - Swallowtail Butterfly ～あいのうた～",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "岩井俊二の映画『スワロウテイル』の劇中バンドが歌う主題歌。劇中でボーカルのグリコを演じたCharaが歌っている。",
+      "en": "The theme from Shunji Iwai’s Swallowtail Butterfly was released under the name of the band in the film. Chara, who plays the band’s singer Glico, sings on the recording."
+    },
+    "thumbnail": "https://img.youtube.com/vi/hLVLVf22Xuw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:05.670Z"
+  },
+  {
+    "youtube_id": "yme7RPJ8V3U",
+    "name": "Pete Rock - Tru Master (feat. Inspectah Deck & Kurupt)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/yme7RPJ8V3U/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:04.670Z"
+  },
+  {
+    "youtube_id": "VNiKaRzDFMA",
+    "name": "EGO-WRAPPIN' - 色彩のブルース",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/VNiKaRzDFMA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:03.670Z"
+  },
+  {
+    "youtube_id": "UeiSE9Jn9wE",
+    "name": "Macy Gray - Sweet Baby (feat. Erykah Badu)",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/UeiSE9Jn9wE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:02.670Z"
+  },
+  {
+    "youtube_id": "-wc0qMerzz0",
+    "name": "Corinne Bailey Rae - Trouble Sleeping",
+    "region": "uk",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/-wc0qMerzz0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:01.670Z"
+  },
+  {
+    "youtube_id": "lqmORiHNtN4",
+    "name": "Janelle Monáe - Cold War",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "撮影では別の構成も収録したが、歌いながらMonáeが涙を流した最初のテイクが採用された。",
+      "en": "The crew filmed other material, but the finished clip uses the first take, in which Monáe tears up while singing."
+    },
+    "thumbnail": "https://img.youtube.com/vi/lqmORiHNtN4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:10:00.670Z"
+  },
+  {
+    "youtube_id": "4bn7QIf50RM",
+    "name": "Nulbarich - It's Who We Are",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4bn7QIf50RM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:09:59.670Z"
+  },
+  {
+    "youtube_id": "d7vTtnevlO4",
+    "name": "Durand Jones & The Indications - Witchoo",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/d7vTtnevlO4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:09:58.670Z"
+  },
+  {
+    "youtube_id": "TcLLpZBWsck",
+    "name": "藤井 風 - きらり",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "藤井 風がHondaのVEZEL e:HEVのために書き下ろした、自身初のCM書き下ろし曲。",
+      "en": "Fujii wrote the song for Honda’s VEZEL e:HEV campaign. It was his first song written specifically for a commercial."
+    },
+    "thumbnail": "https://img.youtube.com/vi/TcLLpZBWsck/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T10:09:57.670Z"
+  },
+  {
     "youtube_id": "Np21rH7Ldto",
     "name": "Erykah Badu - Didn't Cha Know",
     "region": "us",
