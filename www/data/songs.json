@@ -1,19 +1,5 @@
 [
   {
-    "youtube_id": "WXk69QJ-Wr4",
-    "name": "Suchmos - MINT",
-    "region": "jp",
-    "era": "10s",
-    "user_name": "SLAPS",
-    "description": {
-      "ja": "YONCEは、バンドの6人と会場に集まる観客を思い描いて歌詞を書いたと語っている。自分たちを奮い立たせるサッカーのチャントにもたとえた。",
-      "en": "YONCE says he wrote with the six band members and their audience in mind. He likens the song to a football chant the band can use to rally itself."
-    },
-    "thumbnail": "https://img.youtube.com/vi/WXk69QJ-Wr4/mqdefault.jpg",
-    "conscious_turnt": 3,
-    "created_at": "2026-12-14T04:01:27.349Z"
-  },
-  {
     "youtube_id": "Np21rH7Ldto",
     "name": "Erykah Badu - Didn't Cha Know",
     "region": "us",
@@ -24,6 +10,20 @@
       "en": "Badu pulled Tarika Blue's “Dreamflower” from J Dilla's record shelf and chose the passage that became the track's foundation. Dilla showed her how to sample it."
     },
     "thumbnail": "https://img.youtube.com/vi/Np21rH7Ldto/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:27.349Z"
+  },
+  {
+    "youtube_id": "WXk69QJ-Wr4",
+    "name": "Suchmos - MINT",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "YONCEは、バンドの6人と会場に集まる観客を思い描いて歌詞を書いたと語っている。自分たちを奮い立たせるサッカーのチャントにもたとえた。",
+      "en": "YONCE says he wrote with the six band members and their audience in mind. He likens the song to a football chant the band can use to rally itself."
+    },
+    "thumbnail": "https://img.youtube.com/vi/WXk69QJ-Wr4/mqdefault.jpg",
     "conscious_turnt": 3,
     "created_at": "2026-12-14T04:01:26.349Z"
   },
