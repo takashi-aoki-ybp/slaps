@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "T741gjLy0LM",
+    "name": "NxWorries - Daydreaming",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "終盤ではアンダーソン・パークの歌声から、ジャイラス・モジーのギターソロへと移る。",
+      "en": "Anderson .Paak's vocal gives way to a closing guitar solo by Jairus Mozee."
+    },
+    "thumbnail": "https://img.youtube.com/vi/T741gjLy0LM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:59.984Z"
+  },
+  {
+    "youtube_id": "tuyZ9f6mHZk",
+    "name": "宇多田ヒカル - traveling",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "NTTドコモのFOMAのCMに使われた曲。平日の仕事を終えて、夜の街へ出ていく場面から始まる。",
+      "en": "Used in an NTT DoCoMo FOMA commercial, the song opens at the end of the working week as the narrator heads out into the city."
+    },
+    "thumbnail": "https://img.youtube.com/vi/tuyZ9f6mHZk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:58.984Z"
+  },
+  {
+    "youtube_id": "AmEO4Qp2mFw",
+    "name": "Blaque - 808",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "恋で高鳴る心臓をローランドのドラムマシンTR-808になぞらえた、Blaqueのデビューシングル。",
+      "en": "Blaque's debut single compares the rush of attraction to a heartbeat thumping like a Roland TR-808 drum machine."
+    },
+    "thumbnail": "https://img.youtube.com/vi/AmEO4Qp2mFw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:57.984Z"
+  },
+  {
+    "youtube_id": "uKgmu8g-kXE",
+    "name": "AI - ハピネス",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "2011年から2015年までコカ・コーラのクリスマスキャンペーンで使われた。サビでは、一人の笑顔が周りへ広がっていく様子を歌う。",
+      "en": "Used in Coca-Cola Japan's Christmas campaigns from 2011 to 2015, the song follows how one person's smile can spread to those around them."
+    },
+    "thumbnail": "https://img.youtube.com/vi/uKgmu8g-kXE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:56.984Z"
+  },
+  {
+    "youtube_id": "ZNIOrsxsa0A",
+    "name": "Syd - All About Me",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ソロ名義で踏み出した最初のシングル。題名では自分を前に出しながら、歌詞では長く一緒にやってきた仲間への忠誠を強調する。",
+      "en": "Her first solo single puts Syd's name out front while the verses emphasize loyalty to the people who came up with her."
+    },
+    "thumbnail": "https://img.youtube.com/vi/ZNIOrsxsa0A/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:55.984Z"
+  },
+  {
+    "youtube_id": "5U8WZVcxQYY",
+    "name": "PUSHIM × 韻シスト - Don't stop",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/5U8WZVcxQYY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:54.984Z"
+  },
+  {
+    "youtube_id": "7DCXiaXa6ow",
+    "name": "Lady Leshurr - Queen's Speech Ep.5",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "フリースタイル連作の第5弾。前回の歯磨きネタに続き、今回は唇をカリカリのベーコンにたとえるフックが軸になっている。",
+      "en": "The fifth freestyle follows the previous episode's toothbrushing joke with a hook comparing her targets' lips to crispy bacon."
+    },
+    "thumbnail": "https://img.youtube.com/vi/7DCXiaXa6ow/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:53.984Z"
+  },
+  {
+    "youtube_id": "keYOX0Fp_BQ",
+    "name": "Ravyn Lenae - Sticky",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/keYOX0Fp_BQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:52.984Z"
+  },
+  {
+    "youtube_id": "6XPT3sqjB8E",
+    "name": "Chara - ミルク",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/6XPT3sqjB8E/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:51.984Z"
+  },
+  {
+    "youtube_id": "t3MhH2WekcY",
+    "name": "Jamila Woods - Holy",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "教会で育った経験をもとに、ゴスペルのサンプルと詩編の構成を使い、自分を大切にすることを歌う。",
+      "en": "Woods draws on her church upbringing, using a gospel sample and the structure of a psalm to sing about loving herself."
+    },
+    "thumbnail": "https://img.youtube.com/vi/t3MhH2WekcY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T00:08:50.984Z"
+  },
+  {
     "youtube_id": "42lpBD6TdLA",
     "name": "Kota the Friend - Long Beach II",
     "region": "us",
