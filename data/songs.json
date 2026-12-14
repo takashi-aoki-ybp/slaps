@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "WXk69QJ-Wr4",
+    "name": "Suchmos - MINT",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "YONCEは、バンドの6人と会場に集まる観客を思い描いて歌詞を書いたと語っている。自分たちを奮い立たせるサッカーのチャントにもたとえた。",
+      "en": "YONCE says he wrote with the six band members and their audience in mind. He likens the song to a football chant the band can use to rally itself."
+    },
+    "thumbnail": "https://img.youtube.com/vi/WXk69QJ-Wr4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:27.349Z"
+  },
+  {
+    "youtube_id": "Np21rH7Ldto",
+    "name": "Erykah Badu - Didn't Cha Know",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "バドゥがJ・ディラのレコード棚から選んだTarika Blueの「Dreamflower」が曲の土台。使う箇所も自分で選び、ディラからサンプリングの手順を教わった。",
+      "en": "Badu pulled Tarika Blue's “Dreamflower” from J Dilla's record shelf and chose the passage that became the track's foundation. Dilla showed her how to sample it."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Np21rH7Ldto/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:26.349Z"
+  },
+  {
+    "youtube_id": "R53CceEY77Y",
+    "name": "UA - 情熱",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/R53CceEY77Y/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:25.349Z"
+  },
+  {
+    "youtube_id": "GkISDKc_aBc",
+    "name": "Jazmine Sullivan - Pick Up Your Feelings",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "2022年のグラミー賞で最優秀R&Bパフォーマンス賞を受賞し、シルク・ソニックの「Leave the Door Open」と同賞を分け合った。",
+      "en": "At the 2022 Grammys, this track shared Best R&B Performance with Silk Sonic's “Leave the Door Open.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/GkISDKc_aBc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:24.349Z"
+  },
+  {
+    "youtube_id": "qe5pN-xMnPo",
+    "name": "BONNIE PINK - A Perfect Sky",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "資生堂「アネッサ」の夏のCMに流れた曲。本人によると、制作は真冬で、暖房を強くした部屋で夏を思い描いた。",
+      "en": "Used in Shiseido's summer Anessa campaign, the song was written in the middle of winter. BONNIE PINK recalls turning the heat up to get herself thinking about summer."
+    },
+    "thumbnail": "https://img.youtube.com/vi/qe5pN-xMnPo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:23.349Z"
+  },
+  {
+    "youtube_id": "5ojOERy-mf8",
+    "name": "702 - Steelo",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "デビュー盤『No Doubt』からのシングル。ビートにThe Policeの「Voices Inside My Head」をサンプリングしている。",
+      "en": "The single from 702's debut album No Doubt builds its beat around a sample of the Police's “Voices Inside My Head.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/5ojOERy-mf8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:22.349Z"
+  },
+  {
+    "youtube_id": "oaBD-FpzArU",
+    "name": "Kroi - Balmy Life",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/oaBD-FpzArU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:21.349Z"
+  },
+  {
+    "youtube_id": "zl_T365DuZc",
+    "name": "Greentea Peng - Dingaling",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/zl_T365DuZc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:20.349Z"
+  },
+  {
+    "youtube_id": "NB3gWkhLkxM",
+    "name": "The Internet - Come Over",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/NB3gWkhLkxM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:19.349Z"
+  },
+  {
+    "youtube_id": "Mq86e4Fhja0",
+    "name": "India.Arie - Video",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "毛を剃る日も剃らない日もある、という身近な選択から始まり、モデルのような外見を基準に自分を測らなくていいと歌う。",
+      "en": "Starting with everyday choices about whether to shave, India.Arie sings about valuing herself without measuring herself against a fashion model."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Mq86e4Fhja0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-14T04:01:18.349Z"
+  },
+  {
     "youtube_id": "T741gjLy0LM",
     "name": "NxWorries - Daydreaming",
     "region": "us",
