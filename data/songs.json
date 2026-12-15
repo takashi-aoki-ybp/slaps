@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "OA8aw07dpg0",
+    "name": "Bas - Tribe (with J. Cole)",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/OA8aw07dpg0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:54.048Z"
+  },
+  {
+    "youtube_id": "QwBOpqvzxcQ",
+    "name": "Original Love - 接吻",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "田島貴男は、はっぴいえんどやユーミン、歌謡曲を聴き込み、歌詞とメロディーの両方で伝えるポップスを模索した末にこの曲が生まれたと振り返っている。",
+      "en": "Takao Tajima traces the song to years of listening to Happy End, Yumi Matsutoya, and Japanese kayōkyoku while learning how pop could carry an idea through both words and melody."
+    },
+    "thumbnail": "https://img.youtube.com/vi/QwBOpqvzxcQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:53.048Z"
+  },
+  {
+    "youtube_id": "YBB8valskCQ",
+    "name": "D'Angelo - Lady",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/YBB8valskCQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:52.048Z"
+  },
+  {
+    "youtube_id": "4g9Xfw3h9DU",
+    "name": "UA - 甘い運命",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4g9Xfw3h9DU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:51.048Z"
+  },
+  {
+    "youtube_id": "T5WND4daNuM",
+    "name": "Brandy - Full Moon",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/T5WND4daNuM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:50.048Z"
+  },
+  {
+    "youtube_id": "Wz4So_ifXr0",
+    "name": "KAYTRANADA - Lite Spots",
+    "region": "other",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ガル・コスタの「Pontos de Luz」をサンプリング。KAYTRANADAは、以前から何度も別のミックスで耳にし、そのフレーズに惹かれていたと話している。",
+      "en": "The track samples Gal Costa’s “Pontos de Luz.” KAYTRANADA said the passage had long caught his ear when he heard it in other mixes."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Wz4So_ifXr0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:49.048Z"
+  },
+  {
+    "youtube_id": "uCyQZn-wQmQ",
+    "name": "Nulbarich - Kiss You Back",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/uCyQZn-wQmQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:48.048Z"
+  },
+  {
+    "youtube_id": "s2lrXYmpi7w",
+    "name": "iri - Sparkle",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/s2lrXYmpi7w/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:47.048Z"
+  },
+  {
+    "youtube_id": "T8GpG8C0YzA",
+    "name": "Latto - Big Energy",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "トム・トム・クラブの「Genius of Love」をサンプリングした曲。後発のリミックスでは、同じ音源を使った「Fantasy」を歌うマライア・キャリーが参加した。",
+      "en": "The track samples Tom Tom Club’s “Genius of Love.” Mariah Carey, who used the same recording in “Fantasy,” joined Latto for the later remix."
+    },
+    "thumbnail": "https://img.youtube.com/vi/T8GpG8C0YzA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:46.048Z"
+  },
+  {
+    "youtube_id": "6qatTTscK4c",
+    "name": "Kehlani - After Hours",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ダンスホールの「Coolie Dance」リディムを使った曲。Kehlaniは、このリディムで作られたNina Skyの「Move Ya Body」を着想のきっかけに挙げている。",
+      "en": "Built on the dancehall riddim “Coolie Dance,” the track was inspired by a song that used the same rhythm, Nina Sky’s “Move Ya Body.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/6qatTTscK4c/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-15T10:03:45.048Z"
+  },
+  {
     "youtube_id": "hRK7PVJFbS8",
     "name": "Kendrick Lamar - King Kunta",
     "region": "us",
