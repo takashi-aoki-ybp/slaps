@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "HiFqIVQNM4I",
+    "name": "Jazmine Sullivan - Need U Bad",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "サリヴァンは、ミッシー・エリオットがスタジオでこのトラックを聴かせ、レゲエのリズムで歌うよう勧めたと振り返っている。",
+      "en": "Sullivan recalled that Missy Elliott played her the track in the studio and encouraged her to try singing over its reggae rhythm."
+    },
+    "thumbnail": "https://img.youtube.com/vi/HiFqIVQNM4I/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:47.771Z"
+  },
+  {
+    "youtube_id": "Lnj1SLrcIJA",
+    "name": "YUKI - JOY",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "YUKIは、この曲で出会った打ち込みのサウンドが、その後の音楽活動の転機になったと振り返っている。",
+      "en": "YUKI described the song as a turning point because it opened up a new sound for her through programmed instrumentation."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Lnj1SLrcIJA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:46.771Z"
+  },
+  {
+    "youtube_id": "OqEksaLoZYQ",
+    "name": "LL Cool J - Doin' It",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "グレイス・ジョーンズ「My Jamaican Guy」の鍵盤フレーズを土台に、LL Cool JとLeShaunが掛け合う。",
+      "en": "LL Cool J and LeShaun trade lines over a keyboard sample from Grace Jones’s “My Jamaican Guy.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/OqEksaLoZYQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:45.771Z"
+  },
+  {
+    "youtube_id": "PLgYflfgq0M",
+    "name": "Suchmos - STAY TUNE",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "YONCEは、東京の金曜の夜に飲みすぎて帰れなくなる人たちを描こうとしたと話している。",
+      "en": "YONCE said he wanted the song to capture people drinking too much to make it home on a Friday night in Tokyo."
+    },
+    "thumbnail": "https://img.youtube.com/vi/PLgYflfgq0M/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:44.771Z"
+  },
+  {
+    "youtube_id": "MoaceIZxaao",
+    "name": "En Vogue - Giving Him Something He Can Feel",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "映画『Sparkle』のためにカーティス・メイフィールドが書き、アレサ・フランクリンが歌った曲を、エン・ヴォーグがカバーした。",
+      "en": "En Vogue cover a song Curtis Mayfield wrote for the film Sparkle and Aretha Franklin recorded for its soundtrack."
+    },
+    "thumbnail": "https://img.youtube.com/vi/MoaceIZxaao/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:43.771Z"
+  },
+  {
+    "youtube_id": "CM8JTz6FoZE",
+    "name": "MONDO GROSSO - Everything Needs Love feat. BoA",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "この録音でBoAは英語で歌っている。大沢伸一は同じ曲を2021年のベスト盤で、BoAの日本語歌唱による新録音として収めた。",
+      "en": "BoA sings in English on this recording. For his 2021 retrospective, Shinichi Osawa included a new recording with BoA singing in Japanese."
+    },
+    "thumbnail": "https://img.youtube.com/vi/CM8JTz6FoZE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:42.771Z"
+  },
+  {
+    "youtube_id": "-8f895h6a-E",
+    "name": "Solange - I Decided",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/-8f895h6a-E/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:41.771Z"
+  },
+  {
+    "youtube_id": "Uo0c3TECDkM",
+    "name": "Hiatus Kaiyote - Nakamarra",
+    "region": "other",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ナイ・パームが、オーストラリア中央部で働いていた友人ハンナについて書いた曲。題名は、現地でハンナに授けられた名前に由来する。",
+      "en": "Nai Palm wrote the song about her friend Hannah, who was working in Central Australia. The title comes from the name Hannah was given there."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Uo0c3TECDkM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:40.771Z"
+  },
+  {
+    "youtube_id": "Nt6ZwuVzOS4",
+    "name": "藤井風 - 何なんw",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "藤井は、口癖の「何なん」を使って1曲を書こうと考えたと語っている。自分を導こうとする内なる声の視点で歌詞を書いた。",
+      "en": "Fujii built the song around an expression he often uses, “nan-nan.” He wrote it from the perspective of an inner voice trying to guide him."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Nt6ZwuVzOS4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:39.771Z"
+  },
+  {
+    "youtube_id": "zO7YKwjx1Rk",
+    "name": "Ravyn Lenae - Skin Tight feat. Steve Lacy",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/zO7YKwjx1Rk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T10:06:38.771Z"
+  },
+  {
     "youtube_id": "IP4V3TTC3fw",
     "name": "Musiq Soulchild - Halfcrazy",
     "region": "us",
