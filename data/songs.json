@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "OKDjeoKyJk0",
+    "name": "Common - Retrospect for Life (feat. Lauryn Hill)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/OKDjeoKyJk0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:51.242Z"
+  },
+  {
+    "youtube_id": "Wz7T3yEBrEI",
+    "name": "Cymbals - RALLY",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Wz7T3yEBrEI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:50.242Z"
+  },
+  {
+    "youtube_id": "5SK48Bk_RnI",
+    "name": "Jill Scott - A Long Walk",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/5SK48Bk_RnI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:49.242Z"
+  },
+  {
+    "youtube_id": "9PWz-NubVpM",
+    "name": "Angie Stone - Wish I Didn't Miss You",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "オージェイズの1972年の曲「Back Stabbers」をサンプリングしている。",
+      "en": "The track samples the O’Jays’ 1972 single “Back Stabbers.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/9PWz-NubVpM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:48.242Z"
+  },
+  {
+    "youtube_id": "ihuOt81PG_o",
+    "name": "TENDRE - SIGN",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/ihuOt81PG_o/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:47.242Z"
+  },
+  {
+    "youtube_id": "Z5ze4CUAkE8",
+    "name": "H.E.R. - Focus",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Z5ze4CUAkE8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:46.242Z"
+  },
+  {
+    "youtube_id": "R8YwnQMQuJI",
+    "name": "Jorja Smith - Blue Lights",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ディジー・ラスカルの「Sirens」を引用した曲。Smithは、音楽イベントの主催者に観客の人種構成の申告を2008年まで求めていたロンドンの書類Form 696にも着想を得たと語っている。",
+      "en": "The refrain draws on Dizzee Rascal’s “Sirens.” Smith was also inspired by Form 696, which until 2008 asked some London music promoters to disclose their expected audience’s ethnic makeup."
+    },
+    "thumbnail": "https://img.youtube.com/vi/R8YwnQMQuJI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:45.242Z"
+  },
+  {
+    "youtube_id": "Rra3bbZ75yg",
+    "name": "さらさ - ネイルの島",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Rra3bbZ75yg/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:44.242Z"
+  },
+  {
+    "youtube_id": "gZtNNdujXlA",
+    "name": "Furui Riho - Super Star",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "サビ前では、過去と現在の自分をつなぐ箇所に、レコードを思わせる音が入る。",
+      "en": "Just before the chorus, a vinyl-like sound marks the passage that connects her past and present selves."
+    },
+    "thumbnail": "https://img.youtube.com/vi/gZtNNdujXlA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:43.242Z"
+  },
+  {
+    "youtube_id": "_GT9SmA1vlI",
+    "name": "Kelela - Contact",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Kelelaは、出かける支度から混み合ったフロアに入る瞬間まで、クラブへ向かう夜の流れを一曲に込めたと説明している。",
+      "en": "Kelela conceived it as a soundtrack that follows a night out from getting ready to stepping into a packed club."
+    },
+    "thumbnail": "https://img.youtube.com/vi/_GT9SmA1vlI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-16T00:09:42.242Z"
+  },
+  {
     "youtube_id": "OA8aw07dpg0",
     "name": "Bas - Tribe (with J. Cole)",
     "region": "us",
