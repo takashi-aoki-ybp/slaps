@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "OqN0jsSeqPo",
+    "name": "Erykah Badu - Bag Lady",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "バドゥは、前作『Baduizm』を作り終えた直後にこの曲を書いたと語っている。抱え続けている心の重荷を、持ち歩く荷物に重ねた歌。",
+      "en": "Badu says she wrote the song shortly after finishing Baduizm. The bags stand for emotional burdens people continue to carry."
+    },
+    "thumbnail": "https://img.youtube.com/vi/OqN0jsSeqPo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:41.761Z"
+  },
+  {
+    "youtube_id": "SRQbQ_nd4fc",
+    "name": "宇多田ヒカル - Can You Keep A Secret?",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/SRQbQ_nd4fc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:40.761Z"
+  },
+  {
+    "youtube_id": "Si186d57Ra4",
+    "name": "Redman - I'll Bee Dat",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Si186d57Ra4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:39.761Z"
+  },
+  {
+    "youtube_id": "qknDI1k39Ic",
+    "name": "羊文学 - 光るとき",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "塩塚モエカは、アニメ『平家物語』の制作陣から、平家の人々を弔う気持ちで作品を作っていると聞き、その思いを受け止めながら歌詞を書いた。",
+      "en": "Moeka Shiotsuka wrote the lyrics with the anime team’s intent in mind after they told her they were making The Heike Story as a requiem for the people of the Heike clan."
+    },
+    "thumbnail": "https://img.youtube.com/vi/qknDI1k39Ic/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:38.761Z"
+  },
+  {
+    "youtube_id": "cE-bnWqLqxE",
+    "name": "Lauryn Hill - Ex-Factor",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "冒頭の歌い出しには、ウータン・クラン「Can It Be All So Simple」の一節が取り入れられている。",
+      "en": "Hill’s opening vocal reworks a line heard in Wu-Tang Clan’s “Can It Be All So Simple.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/cE-bnWqLqxE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:37.761Z"
+  },
+  {
+    "youtube_id": "7Z7tev5G5_E",
+    "name": "CHEMISTRY - You Go Your Way",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/7Z7tev5G5_E/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:36.761Z"
+  },
+  {
+    "youtube_id": "mpfcydeSGeo",
+    "name": "Mayer Hawthorne - Maybe So, Maybe No",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "デトロイトのソウルグループ、ニュー・ホリデイズの曲をカバーしたもの。",
+      "en": "Hawthorne covers a song by the Detroit soul group the New Holidays."
+    },
+    "thumbnail": "https://img.youtube.com/vi/mpfcydeSGeo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:35.761Z"
+  },
+  {
+    "youtube_id": "Sw1Flgub9s8",
+    "name": "ヨルシカ - 春泥棒",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "n-bunaは、桜の花を命に、花びらを散らす春風を時間に見立てた。題名は、その風が花を奪っていくことから来ている。",
+      "en": "n-buna likens cherry blossoms to life and the spring wind scattering them to time. The title refers to the wind carrying the blossoms away."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Sw1Flgub9s8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:34.761Z"
+  },
+  {
+    "youtube_id": "_oM1DFL43Lk",
+    "name": "Sampha - Blood On Me",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/_oM1DFL43Lk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:33.761Z"
+  },
+  {
+    "youtube_id": "F8NeBYucGcw",
+    "name": "Dijon - Many Times",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ディジョンによれば、Mk.geeがドラムを叩き、曲の軸となるギターのリズムも弾いた。",
+      "en": "Dijon says Mk.gee played the drums as well as the song’s central guitar rhythm."
+    },
+    "thumbnail": "https://img.youtube.com/vi/F8NeBYucGcw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T00:04:32.761Z"
+  },
+  {
     "youtube_id": "HiFqIVQNM4I",
     "name": "Jazmine Sullivan - Need U Bad",
     "region": "us",
