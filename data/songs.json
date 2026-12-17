@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "-CffrF8cm6s",
+    "name": "Evidence - Dutch Angle",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/-CffrF8cm6s/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:39.293Z"
+  },
+  {
+    "youtube_id": "xEHjO4d0BPM",
+    "name": "Masato Hayashi - Lowlife feat. Kohjiya",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/xEHjO4d0BPM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:38.293Z"
+  },
+  {
+    "youtube_id": "3qQqkzq3Xo8",
+    "name": "Leela James - Music",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/3qQqkzq3Xo8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:37.293Z"
+  },
+  {
+    "youtube_id": "fOPOhXKotvU",
+    "name": "BudaMunk × Takumi Kaneko × mimismooth - first jam magic feat. 仙人掌",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/fOPOhXKotvU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:36.293Z"
+  },
+  {
+    "youtube_id": "Dft5VyzHs0E",
+    "name": "Apollo Brown & Planet Asia - The Aura",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Dft5VyzHs0E/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:35.293Z"
+  },
+  {
+    "youtube_id": "Yy8NuFQCBBQ",
+    "name": "MILES WORD. - Prayer feat. 田我流, 仙人掌",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Yy8NuFQCBBQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:34.293Z"
+  },
+  {
+    "youtube_id": "UFEEVX1m9m8",
+    "name": "KRS-One & Buckshot - Survival Skills feat. DJ Revolution",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/UFEEVX1m9m8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:33.293Z"
+  },
+  {
+    "youtube_id": "nSCOXdNCx5c",
+    "name": "TOCCHI - Independent Era feat. HANG & 唾奇",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/nSCOXdNCx5c/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:32.293Z"
+  },
+  {
+    "youtube_id": "WHqMS-THqR0",
+    "name": "Murs - Murs In Retrograde",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/WHqMS-THqR0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:31.293Z"
+  },
+  {
+    "youtube_id": "bSJAX8XM5YE",
+    "name": "Smif-N-Wessun - Gunn Rap",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/bSJAX8XM5YE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T10:07:30.293Z"
+  },
+  {
     "youtube_id": "4lrLdRqV5SQ",
     "name": "Aaliyah - Hot Like Fire (Timbaland's Groove Mix)",
     "region": "us",
