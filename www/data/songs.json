@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "4lrLdRqV5SQ",
+    "name": "Aaliyah - Hot Like Fire (Timbaland's Groove Mix)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4lrLdRqV5SQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:26.056Z"
+  },
+  {
+    "youtube_id": "auh-v9R64r0",
+    "name": "電気グルーヴ - Shangri-La",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "砂原良徳がスタジオでかけた「Spring Rain」を石野卓球が聴き、サンプリングに使おうと提案したことから生まれた。",
+      "en": "The track began when Yoshinori Sunahara played “Spring Rain” in the studio and Takkyu Ishino suggested sampling it."
+    },
+    "thumbnail": "https://img.youtube.com/vi/auh-v9R64r0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:25.056Z"
+  },
+  {
+    "youtube_id": "6Y1Emb7Jyks",
+    "name": "Eric B. & Rakim - Don't Sweat the Technique",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ヤング・ホルト・アンリミテッド「Queen of the Nile」のベースと、クール＆ザ・ギャング「Give It Up」のホーンを組み合わせている。",
+      "en": "The track pairs the bass from Young-Holt Unlimited’s “Queen of the Nile” with horns from Kool & the Gang’s “Give It Up.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/6Y1Emb7Jyks/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:24.056Z"
+  },
+  {
+    "youtube_id": "kAxoPuaNTFk",
+    "name": "BENI - もう二度と…",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "BENIが歌で参加した童子-T「もう一度… feat. BENI」へのアンサーソングとして作られた。",
+      "en": "BENI made this as an answer song to Dohzi-T’s “Mou Ichido…,” on which she sang."
+    },
+    "thumbnail": "https://img.youtube.com/vi/kAxoPuaNTFk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:23.056Z"
+  },
+  {
+    "youtube_id": "wIgOL21S98o",
+    "name": "Toni Braxton - You're Makin' Me High",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "バラードで知られていたブラクストンに、ベイビーフェイスがアップテンポな曲に挑戦するよう勧めたのが、この曲を歌うきっかけだった。",
+      "en": "Braxton recalls that Babyface encouraged her to try an uptempo single after she had become known for ballads."
+    },
+    "thumbnail": "https://img.youtube.com/vi/wIgOL21S98o/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:22.056Z"
+  },
+  {
+    "youtube_id": "Ed-K0pm6DuE",
+    "name": "鈴木真海子 - じゃむ feat. iri",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "鈴木とiriがそれぞれメロディーと歌詞の案を持ち寄り、一緒に曲を組み立てた。",
+      "en": "Suzuki and iri each brought in ideas for melodies and lyrics and built the song together."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Ed-K0pm6DuE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:21.056Z"
+  },
+  {
+    "youtube_id": "qwrqYGjy5Yk",
+    "name": "Alicia Keys - You Don't Know My Name",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "原曲の伴奏には、メイン・イングリーディエント「Let Me Prove My Love to You」のピアノやコーラスが使われている。",
+      "en": "The original recording draws its piano and backing vocals from the Main Ingredient’s “Let Me Prove My Love to You.”"
+    },
+    "thumbnail": "https://img.youtube.com/vi/qwrqYGjy5Yk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:20.056Z"
+  },
+  {
+    "youtube_id": "q87rn2-opJY",
+    "name": "Kroi - Fire Brain",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "内田怜央はインフルエンザで休んでいたときの苛立ちからこの曲を書いた。ギターにシンセのようなエフェクトをかけ、打楽器とコーラスを重ねたという。",
+      "en": "Reo Uchida wrote the song out of the frustration he felt while sick with the flu. He layered percussion and backing vocals with a synth-like guitar effect."
+    },
+    "thumbnail": "https://img.youtube.com/vi/q87rn2-opJY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:19.056Z"
+  },
+  {
+    "youtube_id": "5CzNP_sKWK4",
+    "name": "Greentea Peng - Nah It Ain't The Same",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/5CzNP_sKWK4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:18.056Z"
+  },
+  {
+    "youtube_id": "6WXmaJcguXo",
+    "name": "Lucky Daye - Roll Some Mo",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/6WXmaJcguXo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-17T04:01:17.056Z"
+  },
+  {
     "youtube_id": "OqN0jsSeqPo",
     "name": "Erykah Badu - Bag Lady",
     "region": "us",
