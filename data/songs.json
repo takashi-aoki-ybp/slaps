@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "w1QzBQKYbag",
+    "name": "Faith Evans - Love Like This",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Chic「Chic Cheer」のサンプルを曲全体の土台にしている。アルバム『Keep the Faith』から最初に切られたシングル。",
+      "en": "The track is built around a sample of Chic’s “Chic Cheer.” It was the first single from Keep the Faith."
+    },
+    "thumbnail": "https://img.youtube.com/vi/w1QzBQKYbag/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:07.806Z"
+  },
+  {
+    "youtube_id": "YnL0auXv5iE",
+    "name": "KEN THE 390 - Turn Up feat. T-Pablow & SKY-HI",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/YnL0auXv5iE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:06.806Z"
+  },
+  {
+    "youtube_id": "DlSU15jhyV0",
+    "name": "Maxwell - Whenever Wherever Whatever",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/DlSU15jhyV0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:05.806Z"
+  },
+  {
+    "youtube_id": "rGWj0okXq58",
+    "name": "SOUL SCREAM - Love, Peace & Happiness",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "SOUL SCREAMの18年ぶりの新曲。活動再開を告げるシングルとして発表された。",
+      "en": "SOUL SCREAM released this single to mark their return after 18 years without a new song."
+    },
+    "thumbnail": "https://img.youtube.com/vi/rGWj0okXq58/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:04.806Z"
+  },
+  {
+    "youtube_id": "EKrcOOLpw64",
+    "name": "Amerie - Talkin' to Me",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/EKrcOOLpw64/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:03.806Z"
+  },
+  {
+    "youtube_id": "DuSrnsnFiIQ",
+    "name": "Tokimeki Records - Sweet Escape feat. ひかり",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "歌うのはひかり。映像で主役を務める古町ミナは、アルバム『透明なガール』のシングルや連載漫画に登場する架空の人物。",
+      "en": "Hikari sings the track. Mina Komachi, the lead character on screen, is a fictional figure who appears across the album’s singles and an accompanying serialized comic."
+    },
+    "thumbnail": "https://img.youtube.com/vi/DuSrnsnFiIQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:02.806Z"
+  },
+  {
+    "youtube_id": "Qf06109Zivo",
+    "name": "Ari Lennox - BMO",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "完成前の音源にはドラムとサンプルが使われていた。当初はアルバムに入る予定がなく、マネージャーが耳にしたことで制作が再開した。",
+      "en": "The early version used drums and a sample. It had been left off the album plan until Lennox’s manager heard it and got production moving again."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Qf06109Zivo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:01.806Z"
+  },
+  {
+    "youtube_id": "hh7TpvZaHpQ",
+    "name": "DOUBLE - Driving All Night",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/hh7TpvZaHpQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:01:00.806Z"
+  },
+  {
+    "youtube_id": "HR5J5jUDcnA",
+    "name": "Xscape - Understanding",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/HR5J5jUDcnA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:00:59.806Z"
+  },
+  {
+    "youtube_id": "kaDgT7w4dEg",
+    "name": "Loyle Carner - Nobody Knows (Ladas Road)",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Carnerは父親になることと許しを主題に挙げ、自分がよそ者として扱われていると感じたときにこの曲の言葉を書いたと話している。",
+      "en": "Carner describes the song as being about fatherhood and forgiveness. He wrote its words at a time when he felt treated as an outsider."
+    },
+    "thumbnail": "https://img.youtube.com/vi/kaDgT7w4dEg/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-18T00:00:58.806Z"
+  },
+  {
     "youtube_id": "4lrLdRqV5SQ",
     "name": "Aaliyah - Hot Like Fire (Timbaland's Groove Mix)",
     "region": "us",
