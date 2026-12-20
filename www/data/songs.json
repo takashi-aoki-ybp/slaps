@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "SLCtH9lRj7Q",
+    "name": "Alicia Keys - Diary feat. Tony! Toni! Toné! & Jermaine Paul (Live)",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/SLCtH9lRj7Q/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:03:01.768Z"
+  },
+  {
+    "youtube_id": "TM6CjY_HtOc",
+    "name": "平井堅 - 楽園",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "発売前の1999年12月、川崎のCLUB CITTA'で開いた『Ken’s Bar』のアンコールで、アコースティック編成で披露された。翌月のシングルは平井堅のブレイクのきっかけになった。",
+      "en": "Hirai performed an acoustic version in the encore of his Ken’s Bar show at Kawasaki’s Club Citta’ in December 1999. The single came out the following month and became his breakthrough."
+    },
+    "thumbnail": "https://img.youtube.com/vi/TM6CjY_HtOc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:03:00.768Z"
+  },
+  {
+    "youtube_id": "RyLXatu8_XY",
+    "name": "Denzel Curry - Clout Cobain (Vevo Live Performance)",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Curryは、SNSで注目を集め続けるプレッシャーと、その期待に応えるほど本人が追い詰められていく矛盾を描いた。",
+      "en": "Curry writes about the pressure to keep an online audience’s attention and the toll it takes on the person expected to keep giving that audience more."
+    },
+    "thumbnail": "https://img.youtube.com/vi/RyLXatu8_XY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:59.768Z"
+  },
+  {
+    "youtube_id": "eMbpB84IGyo",
+    "name": "RIRI - That's My Baby",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/eMbpB84IGyo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:58.768Z"
+  },
+  {
+    "youtube_id": "vDmGnGueik8",
+    "name": "Goodie Mob - They Don't Dance No Mo'",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/vDmGnGueik8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:57.768Z"
+  },
+  {
+    "youtube_id": "Tfq4zjzpTPA",
+    "name": "KEN THE 390 - ガッデム!! OSAKA ver. feat. MINT, R-指定 & ERONE",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Tfq4zjzpTPA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:56.768Z"
+  },
+  {
+    "youtube_id": "x4NtdEuJ75k",
+    "name": "Nas - Street Dreams",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/x4NtdEuJ75k/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:55.768Z"
+  },
+  {
+    "youtube_id": "DjRy9zwp_Zo",
+    "name": "nobodyknows+ - ススミダス→",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/DjRy9zwp_Zo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:54.768Z"
+  },
+  {
+    "youtube_id": "3XfkJV41ZBc",
+    "name": "JMSN - Cruel Intentions",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/3XfkJV41ZBc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:53.768Z"
+  },
+  {
+    "youtube_id": "4g8QwVnUM_I",
+    "name": "Monie Love - It's a Shame (My Sister) feat. True Image",
+    "region": "uk",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4g8QwVnUM_I/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-20T10:02:52.768Z"
+  },
+  {
     "youtube_id": "rGRIDXEH1Mo",
     "name": "Ché Noir - Blood Bath",
     "region": "us",
