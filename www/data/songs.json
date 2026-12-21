@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "vbxcPy1qJTU",
+    "name": "Freddie Gibbs & Madlib - Thuggin'",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/vbxcPy1qJTU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:30.598Z"
+  },
+  {
+    "youtube_id": "bUFPHCr5mt0",
+    "name": "CHEMISTRY - Point of No Return",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/bUFPHCr5mt0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:29.598Z"
+  },
+  {
+    "youtube_id": "DIpQ4AZSAf8",
+    "name": "Usher - Nice & Slow",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/DIpQ4AZSAf8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:28.598Z"
+  },
+  {
+    "youtube_id": "FQgH4G3qypI",
+    "name": "ISSUGI from MONJU - FUTURE LISTNING",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/FQgH4G3qypI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:27.598Z"
+  },
+  {
+    "youtube_id": "gFMdIj2UPRk",
+    "name": "Brandy - Best Friend",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/gFMdIj2UPRk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:26.598Z"
+  },
+  {
+    "youtube_id": "rr_qq4AtteE",
+    "name": "傳田真央 - 耳もとにいるよ… ~Ring the bells~",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/rr_qq4AtteE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:25.598Z"
+  },
+  {
+    "youtube_id": "CVm5b9TFi_Y",
+    "name": "Roc Marciano - 76",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/CVm5b9TFi_Y/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:24.598Z"
+  },
+  {
+    "youtube_id": "4e5eeSQ39TA",
+    "name": "KEN THE 390 - 調子悪い feat. サイプレス上野 & DOTAMA",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4e5eeSQ39TA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:23.598Z"
+  },
+  {
+    "youtube_id": "m4-9mYrbXVI",
+    "name": "Kelela - A Message",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ケレラが別れたばかりの関係を振り返って書いた曲。EP『Hallucinogen』の表題曲と同じセッションで生まれた。",
+      "en": "Kelela wrote the song while reflecting on a relationship that had just ended. It came out of the same session as the title track of Hallucinogen."
+    },
+    "thumbnail": "https://img.youtube.com/vi/m4-9mYrbXVI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:22.598Z"
+  },
+  {
+    "youtube_id": "k0ODOYNAuGM",
+    "name": "Estelle - 1980",
+    "region": "uk",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "姉妹で子ども時代を振り返った後、エステルが当時の家族や近所の記憶を約30分で曲にした。映像には本人の家族や友人も出演している。",
+      "en": "After reminiscing with her sister, Estelle turned memories of family and neighbours into the song in about half an hour. Members of her family and friends also appear in the video."
+    },
+    "thumbnail": "https://img.youtube.com/vi/k0ODOYNAuGM/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T10:09:21.598Z"
+  },
+  {
     "youtube_id": "7H_o5whdCQA",
     "name": "SWV - Use Your Heart",
     "region": "us",
