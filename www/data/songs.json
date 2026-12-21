@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "P5rqNyulfsQ",
+    "name": "Tweet - Oops (Oh My) feat. Missy Elliott",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/P5rqNyulfsQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:54.923Z"
+  },
+  {
+    "youtube_id": "M80XXxMKFWw",
+    "name": "青山テルマ - そばにいるね feat. SoulJa",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "SoulJa「ここにいるよ」へのアンサーソング。同じ二人が歌い、今度は青山テルマが表題曲の名義を担う。",
+      "en": "An answer song to SoulJa’s “Koko ni Iru yo.” The two performers reunite here, with Thelma Aoyama taking the lead billing."
+    },
+    "thumbnail": "https://img.youtube.com/vi/M80XXxMKFWw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:53.923Z"
+  },
+  {
+    "youtube_id": "hYTjBhplTGY",
+    "name": "Q-Tip - Vivrant Thing",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/hYTjBhplTGY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:52.923Z"
+  },
+  {
+    "youtube_id": "z25vDfZqNaI",
+    "name": "KREVA - アグレッシ部",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/z25vDfZqNaI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:51.923Z"
+  },
+  {
+    "youtube_id": "A--wCtQ-VUQ",
+    "name": "Dru Hill - In My Bed",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/A--wCtQ-VUQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:50.923Z"
+  },
+  {
+    "youtube_id": "T15hWuRrYG8",
+    "name": "eill - MAKUAKE",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "準備していた楽曲を出せなくなった翌日、eillは雨が上がるのを見て歌詞を書き始めた。その曲を自身のデビュー曲にした。",
+      "en": "When music she had been preparing could no longer be released, eill started writing her own debut single. She recalls seeing the rain clear the following day, a moment that prompted the lyrics."
+    },
+    "thumbnail": "https://img.youtube.com/vi/T15hWuRrYG8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:49.923Z"
+  },
+  {
+    "youtube_id": "q7p-ihYOG5s",
+    "name": "Cypress Hill - I Ain't Goin' Out Like That",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/q7p-ihYOG5s/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:48.923Z"
+  },
+  {
+    "youtube_id": "dUv-YnkeWms",
+    "name": "SIRUP - Keep In Touch feat. SUMIN",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/dUv-YnkeWms/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:47.923Z"
+  },
+  {
+    "youtube_id": "YVLHaqeJzEk",
+    "name": "Lloyd - You feat. Lil Wayne",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/YVLHaqeJzEk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:46.923Z"
+  },
+  {
+    "youtube_id": "Ff_30PIuLy8",
+    "name": "Sampha - Spirit 2.0 (Live on Later... with Jools Holland)",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Ff_30PIuLy8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T00:02:45.923Z"
+  },
+  {
     "youtube_id": "SLCtH9lRj7Q",
     "name": "Alicia Keys - Diary feat. Tony! Toni! Toné! & Jermaine Paul (Live)",
     "region": "us",
