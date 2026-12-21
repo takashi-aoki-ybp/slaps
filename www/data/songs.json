@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "rtfyUvIYaKw",
+    "name": "Coco Jones - ICU",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "ココ・ジョーンズが、互いの仕事の都合で会うタイミングが合わなかった恋愛をもとに書いた曲。離れているほど会いたくなる関係だったと、本人が語っている。",
+      "en": "Coco Jones drew on a relationship in which their careers kept them apart. She recalls that the more time they spent apart, the more they wanted to be together."
+    },
+    "thumbnail": "https://img.youtube.com/vi/rtfyUvIYaKw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:29.539Z"
+  },
+  {
+    "youtube_id": "0_PxVjrVKoc",
+    "name": "HALCALI - エレクトリック先生",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/0_PxVjrVKoc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:28.539Z"
+  },
+  {
+    "youtube_id": "bHH1Sq-mcAw",
+    "name": "Rapsody - 12 Problems (Short Version)",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "JAY-Z「99 Problems」のフレーズを引用し、警察による暴力や人種的不平等を歌う。曲名の「12」は警察を指す俗語。",
+      "en": "Rapsody reworks a phrase from JAY-Z’s “99 Problems” to address police violence and racial inequality. The “12” in the title is slang for the police."
+    },
+    "thumbnail": "https://img.youtube.com/vi/bHH1Sq-mcAw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:27.539Z"
+  },
+  {
+    "youtube_id": "dDvNfeKl5eE",
+    "name": "Dragon Ash - Let yourself go, Let myself go",
+    "region": "jp",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/dDvNfeKl5eE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:26.539Z"
+  },
+  {
+    "youtube_id": "F5QsPFI1B4k",
+    "name": "Mereba - Planet U",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/F5QsPFI1B4k/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:25.539Z"
+  },
+  {
+    "youtube_id": "XdIX8jTdM8Y",
+    "name": "般若 - ちょっとまって",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/XdIX8jTdM8Y/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:24.539Z"
+  },
+  {
+    "youtube_id": "VA8hzUDXvtk",
+    "name": "Sage Francis - The Best of Times",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/VA8hzUDXvtk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:23.539Z"
+  },
+  {
+    "youtube_id": "2IZbzRj3CJk",
+    "name": "SOUL'd OUT - ウェカピポ",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/2IZbzRj3CJk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:22.539Z"
+  },
+  {
+    "youtube_id": "h1Rf0W4co8c",
+    "name": "Yaya Bey - keisha",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/h1Rf0W4co8c/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:21.539Z"
+  },
+  {
+    "youtube_id": "MwOzqLYM6S8",
+    "name": "Monie Love - Monie in the Middle",
+    "region": "uk",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/MwOzqLYM6S8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-21T04:07:20.539Z"
+  },
+  {
     "youtube_id": "P5rqNyulfsQ",
     "name": "Tweet - Oops (Oh My) feat. Missy Elliott",
     "region": "us",
