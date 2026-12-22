@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "toBTPGfurLc",
+    "name": "Kendrick Lamar - Rich Spirit",
+    "region": "us",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/toBTPGfurLc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:53.809Z"
+  },
+  {
+    "youtube_id": "FxBYUDWwSiE",
+    "name": "日之内エミ - GOODIE MEMORIES",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/FxBYUDWwSiE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:52.809Z"
+  },
+  {
+    "youtube_id": "Um99r6sgspY",
+    "name": "LL COOL J - Hey Lover feat. Boyz II Men",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "マイケル・ジャクソンの「The Lady in My Life」をサンプリング。原曲の穏やかな伴奏をループさせ、LL COOL JのラップとBoyz II Menの歌を重ねた。",
+      "en": "The track loops the understated backing of Michael Jackson’s “The Lady in My Life” beneath LL COOL J’s verses and Boyz II Men’s sung refrain."
+    },
+    "thumbnail": "https://img.youtube.com/vi/Um99r6sgspY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:51.809Z"
+  },
+  {
+    "youtube_id": "vVLyNrlwCzw",
+    "name": "晋平太 - CHECK YOUR MIC",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/vVLyNrlwCzw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:50.809Z"
+  },
+  {
+    "youtube_id": "Y91jtjvN3NQ",
+    "name": "Musiq Soulchild - teachme",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/Y91jtjvN3NQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:49.809Z"
+  },
+  {
+    "youtube_id": "DBtJhMNcxfY",
+    "name": "Nao Yoshioka - Make the Change",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/DBtJhMNcxfY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:48.809Z"
+  },
+  {
+    "youtube_id": "-4LVf9qdFYA",
+    "name": "Anthony Hamilton - Comin' from Where I'm From",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "アンソニー・ハミルトンがノースカロライナ州シャーロットで育った頃の記憶をもとに書いた。冒頭の保釈をめぐる一節には、自分の置かれた状況から抜け出せない感覚を込めたと語っている。",
+      "en": "Anthony Hamilton drew on memories of growing up in Charlotte, North Carolina. He says the opening reference to bail also expresses the feeling of being trapped by your own circumstances."
+    },
+    "thumbnail": "https://img.youtube.com/vi/-4LVf9qdFYA/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:47.809Z"
+  },
+  {
+    "youtube_id": "5AFqbuHWaE8",
+    "name": "Sowelu - 誰より好きなのに",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/5AFqbuHWaE8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:46.809Z"
+  },
+  {
+    "youtube_id": "JUGjras2kvQ",
+    "name": "Aaliyah - If Your Girl Only Knew",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/JUGjras2kvQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:45.809Z"
+  },
+  {
+    "youtube_id": "bNdH2wWf57E",
+    "name": "Mnelia - Senseless",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/bNdH2wWf57E/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T04:06:44.809Z"
+  },
+  {
     "youtube_id": "fj-ors_F8w0",
     "name": "Skyzoo - Baker's Dozen feat. Raheem DeVaughn",
     "region": "us",
