@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "kxZaovFzw5Q",
+    "name": "Freddie Gibbs - Fake Names",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/kxZaovFzw5Q/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:41.708Z"
+  },
+  {
+    "youtube_id": "59Tx5oTFfiY",
+    "name": "餓鬼レンジャー - SAMURAI SOLDIER feat. CHEHON",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/59Tx5oTFfiY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:40.708Z"
+  },
+  {
+    "youtube_id": "bQRzrnH6_HY",
+    "name": "Usher - You Make Me Wanna...",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "交際相手がいながら親しい友人に惹かれていく葛藤を、アコースティックギターの反復に重ねて歌う。",
+      "en": "An acoustic guitar figure runs through a song about falling for a close friend while already in a relationship."
+    },
+    "thumbnail": "https://img.youtube.com/vi/bQRzrnH6_HY/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:39.708Z"
+  },
+  {
+    "youtube_id": "wW9gqmEylHk",
+    "name": "為岡そのみ - PINK MOON",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/wW9gqmEylHk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:38.708Z"
+  },
+  {
+    "youtube_id": "4zb6Dbp7VjU",
+    "name": "Kem - Love Calls",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4zb6Dbp7VjU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:37.708Z"
+  },
+  {
+    "youtube_id": "sITcZJybyEw",
+    "name": "般若 - シングルマザー",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/sITcZJybyEw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:36.708Z"
+  },
+  {
+    "youtube_id": "3tM103RrHJE",
+    "name": "Nao - Make It Out Alive feat. SiR",
+    "region": "uk",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "Naoは『Saturn』の中でこの曲を、別れのあと、今の苦しさから抜け出せるのか自問する場面として位置づけている。",
+      "en": "On Saturn, Nao places this song in the aftermath of a breakup, at the point where she wonders how she will get through it."
+    },
+    "thumbnail": "https://img.youtube.com/vi/3tM103RrHJE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:35.708Z"
+  },
+  {
+    "youtube_id": "4hYCmPBlmwc",
+    "name": "H.E.R. - Could've Been feat. Bryson Tiller",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/4hYCmPBlmwc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:34.708Z"
+  },
+  {
+    "youtube_id": "ahmuWmPgp-8",
+    "name": "RIRI - RUSH",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/ahmuWmPgp-8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:33.708Z"
+  },
+  {
+    "youtube_id": "D7rm9t5S4uE",
+    "name": "Maxwell - Ascension (Don't Ever Wonder)",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/D7rm9t5S4uE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-22T10:01:32.708Z"
+  },
+  {
     "youtube_id": "toBTPGfurLc",
     "name": "Kendrick Lamar - Rich Spirit",
     "region": "us",
