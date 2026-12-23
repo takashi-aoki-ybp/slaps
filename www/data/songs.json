@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "kcP8QJ_tTP0",
+    "name": "Black Milk - Give the Drummer Sum",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/kcP8QJ_tTP0/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:14.159Z"
+  },
+  {
+    "youtube_id": "FKvrS06gCLI",
+    "name": "AI - 最終宣告",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/FKvrS06gCLI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:13.159Z"
+  },
+  {
+    "youtube_id": "PhfCgSA6DeQ",
+    "name": "Donell Jones - Where I Wanna Be",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/PhfCgSA6DeQ/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:12.159Z"
+  },
+  {
+    "youtube_id": "px1X61O7PJs",
+    "name": "般若 - MY HOME feat. 秋田犬どぶ六",
+    "region": "jp",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/px1X61O7PJs/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:11.159Z"
+  },
+  {
+    "youtube_id": "qurhsou1_nk",
+    "name": "Jon B. - Are U Still Down?",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/qurhsou1_nk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:10.159Z"
+  },
+  {
+    "youtube_id": "_VsqDQnL8gc",
+    "name": "宏実 - Sweet Karma",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/_VsqDQnL8gc/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:09.159Z"
+  },
+  {
+    "youtube_id": "8dtzMPApA4M",
+    "name": "112 - Cupid",
+    "region": "us",
+    "era": "90s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/8dtzMPApA4M/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:08.159Z"
+  },
+  {
+    "youtube_id": "SPl5HHKIsSs",
+    "name": "為岡そのみ - E-S-C-A-P-E",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/SPl5HHKIsSs/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:07.159Z"
+  },
+  {
+    "youtube_id": "8XNaPX6MKlU",
+    "name": "Mary J. Blige - Be Without You",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/8XNaPX6MKlU/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:06.159Z"
+  },
+  {
+    "youtube_id": "gxfcHX_0F5A",
+    "name": "Raheem DeVaughn - Customer",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/gxfcHX_0F5A/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T10:00:05.159Z"
+  },
+  {
     "youtube_id": "tgE3BTyGA6o",
     "name": "BASI - 夕暮れ feat. HANG",
     "region": "jp",
