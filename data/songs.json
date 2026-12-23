@@ -1,5 +1,145 @@
 [
   {
+    "youtube_id": "LDjpax9-PfE",
+    "name": "Gang Starr - Rite Where U Stand feat. Jadakiss",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/LDjpax9-PfE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:28.063Z"
+  },
+  {
+    "youtube_id": "3vwr1L30qiw",
+    "name": "NORIKIYO - 何だそりゃ？",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/3vwr1L30qiw/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:27.063Z"
+  },
+  {
+    "youtube_id": "78YDlgZfPus",
+    "name": "Aaliyah - We Need a Resolution feat. Timbaland",
+    "region": "us",
+    "era": "00s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/78YDlgZfPus/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:26.063Z"
+  },
+  {
+    "youtube_id": "vSvidbcFws8",
+    "name": "宏実 - フレンドゾーン feat. CIMBA",
+    "region": "jp",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/vSvidbcFws8/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:25.063Z"
+  },
+  {
+    "youtube_id": "zI1eLwVuSeI",
+    "name": "J. Cole - Can't Get Enough feat. Trey Songz",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/zI1eLwVuSeI/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:24.063Z"
+  },
+  {
+    "youtube_id": "AVlaVkH9AQE",
+    "name": "當山みれい - Dear My Boo",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "當山みれいは、清水翔太の「My Boo」をラブレターに見立てて、その相手が彼を支えようとする気持ちを返事として書いた。",
+      "en": "Mirei Touyama treated Shota Shimizu’s “My Boo” as a love letter and wrote back from the perspective of someone who wants to support him."
+    },
+    "thumbnail": "https://img.youtube.com/vi/AVlaVkH9AQE/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:23.063Z"
+  },
+  {
+    "youtube_id": "mDh-5u9SRpk",
+    "name": "Dreezy - Close to You feat. T-Pain",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/mDh-5u9SRpk/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:22.063Z"
+  },
+  {
+    "youtube_id": "s4dKpJER9E4",
+    "name": "AISHA - この声枯らして feat. CHEHON",
+    "region": "jp",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/s4dKpJER9E4/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:21.063Z"
+  },
+  {
+    "youtube_id": "tQ32A1limns",
+    "name": "Pip Millett - Hard Life",
+    "region": "uk",
+    "era": "20s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "祖父母の経験に触れながら、抱えてきた心の傷と向き合うには、自分の気持ちに耳を傾ける時間が必要だと歌う。",
+      "en": "Drawing on her grandparents’ experiences, Millett sings about taking the time to listen to yourself as you work through unresolved trauma."
+    },
+    "thumbnail": "https://img.youtube.com/vi/tQ32A1limns/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:20.063Z"
+  },
+  {
+    "youtube_id": "BQqEMLOOMCo",
+    "name": "SiR - Hair Down feat. Kendrick Lamar",
+    "region": "us",
+    "era": "10s",
+    "user_name": "SLAPS",
+    "description": {
+      "ja": "",
+      "en": ""
+    },
+    "thumbnail": "https://img.youtube.com/vi/BQqEMLOOMCo/mqdefault.jpg",
+    "conscious_turnt": 3,
+    "created_at": "2026-12-23T00:09:19.063Z"
+  },
+  {
     "youtube_id": "kxZaovFzw5Q",
     "name": "Freddie Gibbs - Fake Names",
     "region": "us",
